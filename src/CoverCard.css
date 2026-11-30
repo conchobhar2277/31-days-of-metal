@@ -16,7 +16,7 @@
 
 #center-subtitle {
   text-align: center;
-  font-size: 1.5em;
+  font-size: 2em;
   color: #fff;
 }
 
@@ -31,7 +31,20 @@
 }
 
 #sub-genre {
+  border-radius: 10px;
+  border-width: 3px;
+  border-style: solid;
+  border-color: rgb(0, 0, 0);
+  background-color: rgba(182, 182, 182, 0.3);
+  width: 30%;
+  height: fit-content;
+  margin: 0 auto;
+  line-height: 0.2;
+
   text-align: center;
-  color: #fff;
-  font-size: 1.5em;
+  color: white; /* Inner fill color of the font */
+  -webkit-text-stroke: 2px black; 
+  font-size:1.7em;
+
+  margin-bottom: 25px;
 }

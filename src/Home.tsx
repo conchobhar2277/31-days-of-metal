@@ -13,6 +13,17 @@ import SpotifyLogo from "./assets/spotify.png";
 function Home() {
 const navigate = useNavigate();
 const thoughtsRef = useRef<HTMLTextAreaElement>(null);
+
+const benBlog = `What is this that stands before me?
+Figure in black that points at me
+Turn around quick, and start to run
+Find out I’m the chosen one…
+In an escape from their industrial factory lifestyle awaiting them in Birmingham, England. Tony Iommi, Geezer Butler, Bill Ward and Ozzy Osbourne came together to form a band called the “Polka Tulk Blues Company”, only to form shortly after as the band “Earth.” Upon discovering this name was already in the hands of another British band at the time, they would discover themselves as “Black Sabbath.” Their debut album would be primarily recorded in a mere 12-hour session at Regent Sound Studios in London. Their tight budget is reflected in the tracklist, which bundles many of the songs together. The opening verse is written above, based off of a vision, likely induced by sleep paralysis, that Butler had one night. The iconic album cover would be photographed at the Mapledurham Watermill in Oxfordshire, England, and focus on model Louisa Livingstone.  
+It should come to no surprise that we open “31 days of Metal” with this album. By our shared opinion (and many others) this is where metal definitively begins. In fact, the 2025 farewell show “Back to the Beginning,” which was a giant who’s-who in the metal world further proves this point. I digress, the group had a fascination with horror, and more specifically why people desire the feeling of being frightened. They would meld this idea into dark themes and a focus on the ominous. This brings me to Tony Iommi, who through both this album and especially in their later installment, Master Of Reality wrote the blueprint for the metal riff. Coming off an incident at a sheet metal factory (his last day working there), Iommi lost two of his right hand fingertips, replacing them with homemade prosthetic fingertips. In order to adapt, Iommi initially used banjo strings on his guitar for lighter tension, later replacing them with newly available light-guage strings. The real secret to his success came from down-tuning his guitar, which would lead to his iconic deep, dark tone. 
+Aside from Iommi, every member of this band was essential to this new style. The household name, Ozzy Osbourne makes the listener feel as though there is no escape, that he too is afraid of the monsters he describes. Bill Ward leans into cymbal and kick heavy rhythms, switching tempo often throughout songs and helping create what we know as the breakdown. Geezer Butler gives us no better example of his bass proficiency than in the intro to “N.I.B.” However, despite their sound and many listener’s belief, many of Sabbath’s songs air into the positive. “N.I.B.” is a love song that follows the perspective of Luscifer as he turns to good through the embrace of a woman. “The Wizard” describes a Tolkien-inspired sorcerer that banishes all evil in the land. 
+So I urge you as the listener to take Sabbath with you as we go through this month's assortment, and note where you hear this band’s style in the music of others. In the beginning, there was Black Sabbath, and in the end there will be Black Sabbath.`;
+
+const connorBlog = '';
   return (
     <>
     {/* Header buttons for sections/pages
@@ -43,15 +54,15 @@ const thoughtsRef = useRef<HTMLTextAreaElement>(null);
         <div id = "center-title">
           <h1>31 DAYS OF METAL!</h1>
         </div>
-        <CoverCard subgenre="The Original" text="Black Sabbath" color="rgba(0, 0, 0, 0.8)" albumimg={sabbath1} logoimg={sabbath1logo} />
+        <CoverCard subgenre="The First" text="Black Sabbath" color="rgba(0, 0, 0, 0.8)" albumimg={sabbath1} logoimg={sabbath1logo} />
       </section>
 
       <section id = "mini-spacer"></section>
       
       <section ref={thoughtsRef} id="thoughts">
         {/* want this to be pulled from area ben can write in */}
-        <Card title="Ben's Thoughts" text="Ben" color="rgba(0, 0, 0, 0.8)" />
-        <Card title="Connor's Thoughts" text="{ConnorText}" color="rgba(0, 0, 0, 0.8)" />
+        <Card title="Ben's Thoughts" text={benBlog}  color="rgba(0, 0, 0, 0.8)" />
+        <Card title="Connor's Thoughts" text={connorBlog} color="rgba(0, 0, 0, 0.8)" />
       </section>
 
       <section id = "mini-spacer"></section>
@@ -64,7 +75,7 @@ const thoughtsRef = useRef<HTMLTextAreaElement>(null);
       <section id = "mini-spacer"></section>
 
       <section id = "spotify">
-        <a href="https://open.spotify.com/album/2XbWaerVk9fjhEiGSrd6TF" target="_blank" rel="noopener noreferrer">
+        <a href="https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj?si=BfZWzP6UTfOqjmMxUlPHag" target="_blank" rel="noopener noreferrer">
           <img src={SpotifyLogo} alt="Spotify Logo" />
         </a>
       </section>
