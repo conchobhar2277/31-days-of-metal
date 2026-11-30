@@ -1,0 +1,12 @@
+.header-btn {
+  padding: 5px 12px;
+  font-size: 1.0em;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.6);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.header-btn:hover {
+  background-color: rgba(59, 59, 59, 0.6);
+  color: rgba(255, 255, 255, 1);
+}

@@ -1,0 +1,71 @@
+import CalenderEntry from "./CalendarEntry";
+import "./Calendar.css";
+import { useRef } from "react";
+import { useNavigate } from "react-router-dom";
+
+import ronnie from "./assets/ronnie.png";
+import sabbath from "./assets/Album-Covers/Sabbath1.jpg";
+import mark from "./assets/markW.png";
+
+function Calendar() {
+    const navigate = useNavigate();
+    const aboutRef = useRef<HTMLElement>(null);
+
+    return (
+        <div id="background">
+
+            <header id="page-header">
+                <button id="back-button" className="header-btn" onClick={() => navigate("/")}>
+                    Back to Today
+                </button>
+                <button id="about-button" className="header-btn" onClick={() => navigate("/about")}>
+                    About
+                </button>
+            </header>
+
+            <div id="calendar-title">
+                <h1>Calendar</h1>
+            </div>
+
+            
+            <section id="calendar-section">
+                <div id="calendar">
+                    <CalenderEntry title="12/01/31" img={sabbath} onClick={() => navigate("/")} />
+                    <CalenderEntry title="12/02/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/03/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/04/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/05/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/06/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/07/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/08/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/09/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/10/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/11/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/12/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/13/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/14/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/15/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/16/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/17/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/18/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/19/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/20/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/21/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/22/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/23/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/24/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/25/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/26/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/27/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/28/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/29/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/30/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/31/31" img={mark} onClick={() => navigate("")} />
+                </div>
+            </section>
+
+        </div>
+    );
+}
+
+export default Calendar;

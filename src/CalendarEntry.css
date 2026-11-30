@@ -1,0 +1,29 @@
+.calendar-entry {
+    padding: 16px;
+    margin: 8px 0;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    display: inline-flex;
+    color: #fff;
+}
+
+.calendar-entry title {
+    
+}
+
+.calendar-entry h2 {
+    font-size: 1.5em;
+    margin-bottom: 8px;
+}
+
+.calendar-entry img {
+    width: 100px;
+    height: 100px;
+    border-radius: 10%;
+    transition: transform 0.3s ease;
+}
+
+.calendar-entry img:hover {
+    transform: scale(1.1);
+}
