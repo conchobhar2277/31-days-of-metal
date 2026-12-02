@@ -12,12 +12,16 @@
     border-color: grey;
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
+    max-width: 100%;
+    width: 30%;
 
     @media (max-width: 768px) {
         padding: 10px;
         border-width: 2px;
+        width: 80%;
         border-radius: 5px;
+        
     }
 }
 
@@ -37,6 +41,7 @@
   max-width: 100%;
   aspect-ratio: 16 / 9;
   height: auto;
+  align-self: stretch;
 }
 
 @media (max-width: 768px) {
