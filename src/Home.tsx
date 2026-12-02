@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import ronnieimg from "./assets/ronnie.png"; //Funny
-import sabbath1 from "./assets/Album-Covers/Sabbath1.jpg";
-import sabbath1logo from "./assets/logos/RSabbath1logo.png";
+import albumcover from "./assets/Album-Covers/RIB.webp";
+import logo from "./assets/logos/slayer-logo.webp";
 import Card from "./Card";
 import VideoCard from "./VideoCard";
 import "./Home.css";
@@ -14,23 +14,25 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const benBlog = `What is this that stands before me?
-Figure in black that points at me
-Turn around quick, and start to run
-Find out I’m the chosen one…
-In an escape from their industrial factory lifestyle awaiting them in Birmingham, England. Tony Iommi, Geezer Butler, Bill Ward and Ozzy Osbourne came together to form a band called the “Polka Tulk Blues Company”, only to form shortly after as the band “Earth.” Upon discovering this name was already in the hands of another British band at the time, they would discover themselves as “Black Sabbath.” Their debut album would be primarily recorded in a mere 12-hour session at Regent Sound Studios in London. Their tight budget is reflected in the tracklist, which bundles many of the songs together. The opening verse is written above, based off of a vision, likely induced by sleep paralysis, that Butler had one night. The iconic album cover would be photographed at the Mapledurham Watermill in Oxfordshire, England, and focus on model Louisa Livingstone.  
-It should come to no surprise that we open “31 days of Metal” with this album. By our shared opinion (and many others) this is where metal definitively begins. In fact, the 2025 farewell show “Back to the Beginning,” which was a giant who’s-who in the metal world further proves this point. I digress, the group had a fascination with horror, and more specifically why people desire the feeling of being frightened. They would meld this idea into dark themes and a focus on the ominous. This brings me to Tony Iommi, who through both this album and especially in their later installment, Master Of Reality wrote the blueprint for the metal riff. Coming off an incident at a sheet metal factory (his last day working there), Iommi lost two of his right hand fingertips, replacing them with homemade prosthetic fingertips. In order to adapt, Iommi initially used banjo strings on his guitar for lighter tension, later replacing them with newly available light-guage strings. The real secret to his success came from down-tuning his guitar, which would lead to his iconic deep, dark tone. 
-Aside from Iommi, every member of this band was essential to this new style. The household name, Ozzy Osbourne makes the listener feel as though there is no escape, that he too is afraid of the monsters he describes. Bill Ward leans into cymbal and kick heavy rhythms, switching tempo often throughout songs and helping create what we know as the breakdown. Geezer Butler gives us no better example of his bass proficiency than in the intro to “N.I.B.” However, despite their sound and many listener’s belief, many of Sabbath’s songs air into the positive. “N.I.B.” is a love song that follows the perspective of Luscifer as he turns to good through the embrace of a woman. “The Wizard” describes a Tolkien-inspired sorcerer that banishes all evil in the land. 
-So I urge you as the listener to take Sabbath with you as we go through this month's assortment, and note where you hear this band’s style in the music of others. In the beginning, there was Black Sabbath, and in the end there will be Black Sabbath.`;
+  const benBlog = `For our Thrash Metal day we decided to celebrate 40 years of Reign In Blood, Slayer’s third album that, to many, is hailed as their best. I would personally like to attribute this accolade solely to vocalist Tom Ayara’s iconic scream in the opening track, “Angel Of Death” but we all know that would be inaccurate. This album provides more punch than just about every metal installment before it, in a mere 29-minute package. There seemed to be this fight for speed at the time, as Metallica’s historic release Master Of Puppets had hit the shelves less than a year prior, with whirlwind tracks like “Battery” and at the time of recording, Slayer was in a heated feud with Napalm Death over a claim that ND could play much faster. This led to the speedy track, “Necrophobic.” To peek back at the meaning of Thrash Metal, it is no surprise that the status of these bands leaned heavily on how fast they could play. 
+I was hit by the power of Slayer through their following album, South Of Heaven, in which the band would take a swing at slowing things down. I do not recall what state of mind I was in at the time, but regardless, I was blown away. Contrary to many of the metal albums I had heard in my past, Slayer was able to create a very distinct soundscape, immediately immersing me in the hellscape formed in their mind. Compared to their brothers in the big four (Metallica, Megadeth and Anthrax) Slayer always seemed to stand out to me. They had to be the most hardcore, the most demon-like. They’ve shoveled this bad-boy attitude into the modern day, coming under more recent scrutiny for “mistreating” their fanbase. Which leads me to my next point.
+As a jam-band fan, I have always put a lot of affection towards the communities that surround these groups, no matter the genre. A strong fanbase can promote and extend the legend of these musicians, and completely change what the band’s live environment looks like. Slayer had a wildly devoted fanbase, and still does. The staple call for a fan, no matter if the band is playing or not, is to just shout “SLAYER!” A ritual that, while hilarious to the outsider, is very much a real reflex of dedication. 
+To close, Reign In Blood finds itself at the great crossroads for Slayer. They were finally in the mainstream, and every decision that would follow was now in the eyes of the mass audience. The production alone (which was partially done by Rick Rubin) is a great representation of their focus on a tight product. Thrash was not just fast-noise. It now had nuance and style, without sacrificing what every fan truly desires, to wring their necks out headbanging to “Jesus Saves.” That’s Slayer for y’all.`;
 
-  const connorBlog = `"It’s all Black Sabbath"
-A statement Benjamin and I frequently use when listening to a metal or metal adjacent tune, and a statement that is not entirely untrue. 
-A true band of misfits out of the manufacturing mega-hub plagued by social and economic issues, which often blended into the works of its equally booming music scene, including groups like UB40, Duran Duran, and Electric Light Orchestra. While these artists are legendary in their respective genres, when most hear metal, their minds go to Geezer Butler, Bill Ward, Tony Iommi, and the Crown prince of darkness himself, Ozzy Osbourne. Prior to their 1970 debut, Iommi and Ozzy had known each other from their younger days at school, connecting later in life when Iommi and Ward left their previous bands to return to Birmingham, while Butler connected with the group through the local music circuit. They all came from similar backgrounds, growing up in working class Birmingham, working at local factories (Iommi notably slicing the tips of his fingers off at a sheet metal factory), playing gigs around the city, and listening to proto-metal, blues, and jazz which would all influence the lyrics their infamous (but relatively short) first go as a group. 
-In 1969, the members booked a two day studio session, and with lyrics mainly written by Butler and musical direction steered primarily by Iommi, they completely skipped the second day and ripped through the 5 track monument of metal in 12 hours. This came with improvisations to both tone and lyrics, being the first track is mostly Ozzy just spewing imagery from a nightmare Iommi described with “Figure in black that points at me”, and Iommi followed suit with a “nightmare-ish” guitar riff at the end of the over 6 minute piece.
-Now, it is important to highlight that Black Sabbath by no means “invented” metal (That being they took large musical inspiration from proto-metal/rock groups like Zeppelin and Deep Purple, along with the blues and jazz). However, their use of dark fantasy and horror, blended with their often pessimistic outlook on their economic, political, and social surroundings paired so beautifully with the musical framework spearheaded by Tony Iommi (and a whole lot of distortion), helping to shape and define what many would come to see as a blueprint for metal, making them not the founders of the genre, but the forefathers of every subgenre to come afterward.
-As for my thoughts on the album, it's the opposite of spotless, and that's what makes it impeccable. I could truly go on for days talking about it, from that early atmosphere surrounding listeners with sounds of rain and screams, to the headbanging, electric, heavy harmonica that just rounds out a song you couldn't expect to improve upon the epic nature of it's subject matter. There are so many interesting stories to come out of just the making of this album which only adds to the its musical direction, creating this unique feeling that every part of this record was incredibly intentional in emmiting an emotion that can only be tied to a genre as distinct as the makers, and we haven't even gotten to the meat of Black Sabbath's history as a band. I often revisit the first song, with such vivid imagery of this horrific, satanic, dark figure that almost serves as an ominous puppet master that looms throughout the album. Above that, I am a humongous lord of the rings fan and I remember listening to arguably the record’s biggest hit “The Wizard” for the first time and immediately googling if it was based on Gandalf (spoiler: It is!). And of course, I could never leave out Geezer Butler’s notorious electric bass part at the beginning of N.I.B, prepping the listeners for the finale of a 4 song mashup that would go on to be another hit off this debut. While this by no means is my favorite Sabbath album, and to no surprise is not their finest quality in terms of message, sound, prowess, and cohesiveness among the group, it was fresh and distinct, while also giving clear reference to their influence from blues and jazz through tempo changes, jazzy mixups on the drums and guitar, and Ozzy’s killer vocals. It lays a stone foundation that is so strong it can be referred back to not just within the band’s own discography, but also within the entire genre, and that to me is simply incredible.
-Benjamin and I are certainly excited to be highlighting the metal genre this month, but for all its complexities, ingenuities, and oddities, it can truly all be boiled down to a band out of Birmingham, and fair warning that this will certainly not be the last time we bring them up, cause at the end of the day…
-It’s all Black Sabbath.`;
+  const connorBlog = `I have never done speed before. I will never do speed in my life.
+However, if someone came up to me and asked what album I think could epitomize the feeling of shooting speed, I would say 3 words.
+Reign.
+In.
+Blood.
+Now, let’s take a minute to talk about thrash metal. Thrash metal is defined by Cambridge Dictionary as “a very fast type of heavy metal music, that also has some features of punk rock”, but that is both entirely vague and cannot fully encapsulate a sub-genre so important to the introduction of metal into the mainstream. Now thrash metal by my account is…
+A very fast type of metal, that also has some features of punk rock.
+Yep. That’s what it is. 
+It’s a sprawling combination of pulsating drum patterns below a raging sea of wiring guitar parts and notably high pitched vocal screaming. If you kept up with 31 Days of Punk back in 2025, Benjamin and I highlighted punk’s absurdity when it came to musical direction, keeping listeners on their toes and trying not to blend into “just noise”. This is mirrored in the signature speeds and tempo changes of thrash metal. Now it would be deemed offensive to die hard fans of either genre to tie similarities between the two, but 80s punk and thrash from a musical, lyrical, and social stance were not so different as their followers wanted to make it seem.
+Now what’s different then? Well, this is metal at the end of the day, and while it has its fair share of blows directed at Reagan, social inequalities, economic disparity, along with perspectives on youth angst, they took inspiration from the dark imagery of their predecessors and etched lyrics often involving satanic rituals, demons, war, religion, and death. This was what hooked the angry, the frustrated, the rebellious, and the curious to (not dissimilar to punk) give themselves to the music and bang heads with their like-minded companions in clubs around the world. It is the iconic movement that sparked the dinner table arguments of “Who’s the best of the big four?”, “Do you really prefer the politically charged 'Master of Puppets' over the masterpiece that is 'Ride the Lightning'?”, “Is Dave Mustaine better than Kirk Hammett?”, and of course the end of meal toast to what is often described as the greatest thrash metal album of all time,
+Reign in Blood, by Slayer.
+28 minutes and 55 seconds. That’s the length of this monument in metal history, almost as if they continued to record until they physically couldn’t play it faster. But they didn’t do that of course. In fact, this album was co-produced by Rick Rubin, serving as Slayer’s 3rd entry into their discography, and would also be the first album recorded by a non hip-hop group at def jam records. Released on January 1st, 1986, the album features 10 colossal tracks that packs every punch the tag team of Kerry King and Jeff Hanneman wanted to throw. A notable feature of the album is its distinct lack of reverb, which Rubin ultimately used as a way to shape the sound and keep the album length compact, focusing primarily on the speed and clear tone of the riffs and vocals. A crowd favorite is the legendary scream Tom Araya cries at the beginning of the album which was said to be “instinctive” and according to interviews, was his first take. The album would go on to be certified gold by sales figures, now ranging within the 700,000 rangefor copies sold just in the US.
+Slayerrrrrrrrr!!! I fell in love with Slayer through their 1988 release, 'South of Heaven', but after experiencing this album front to back, it’s gonna be hard to choose a favorite. It truly finds its way to stay consistent in that awesome “thrashing” sound, while also keeping every track distinct enough so as not to mull them over as a lazy blend of noise. It’s the perfect record to turn your speaker up past the max and punch a hole through the wall, and all the while you will be breaking your voice to lyrics of powerful criticism toward fascists beliefs, nazi experimentation, blind devotion, and as expected, dark fantastical imagery detailing the apocalypse. I mean it is simply one of the most epic, loud, unapologetic metal albums I have ever listened to, leaving me satisfied with its short run-time, but ready to turn the volume up and rip the album again.
+So happy 40th anniversary to Reign in Blood by the gods of thrash metal themselves, and with their generous hearts they offer you 29 minutes of unbridled adrenaline.`;
 
   return (
     <>
@@ -78,11 +80,11 @@ It’s all Black Sabbath.`;
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre="Metal"
-            text="Black Sabbath"
+            subgenre="Thrash Metal"
+            text="Reign in Blood"
             color="rgba(0, 0, 0, 0.8)"
-            albumimg={sabbath1}
-            logoimg={sabbath1logo}
+            albumimg={albumcover}
+            logoimg={logo}
           />
         </section>
 
@@ -107,16 +109,16 @@ It’s all Black Sabbath.`;
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="0lVdMbUx1_k"
-            videotitle="'Black Sabbath' music video"
-            choice="Black Sabbath"
+            youtubeId="Y9twE4m8yUg"
+            videotitle="Necrophobic (Live 1986)"
+            choice="Necrophobic"
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="0lVdMbUx1_k"
-            videotitle="'Black Sabbath' music video"
-            choice="Black Sabbath"
+            youtubeId="mK5aLPy8zJs"
+            videotitle="Jesus Saves (Live from New York)"
+            choice="Jesus Saves"
             name="Connor"
           />
         </section>
@@ -125,7 +127,7 @@ It’s all Black Sabbath.`;
 
         <section id="spotify">
           <a
-            href="https://open.spotify.com/album/4ZLy3U2q17Yjw7jkjXPJQj?si=BfZWzP6UTfOqjmMxUlPHag"
+            href="https://open.spotify.com/album/2DumvqHl78bNXuvU9kQfPN"
             target="_blank"
             rel="noopener noreferrer"
           >
