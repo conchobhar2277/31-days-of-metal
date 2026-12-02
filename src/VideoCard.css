@@ -13,11 +13,44 @@
     display: flex;
     justify-content: center;
     align-items: center;
+
+    @media (max-width: 768px) {
+        padding: 10px;
+        border-width: 2px;
+        border-radius: 5px;
+    }
 }
 
 .video-title {
   text-align: center;
   color: #fff;
+
+  @media (max-width: 768px) {
+    font-size: 1.2em;
+  }
+}
+
+.videoI,
+.videoI iframe,
+.videoI video {
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .video {
+    padding: 10px;
+    border-width: 2px;
+    border-radius: 5px;
+  }
+
+  .video-title,
+  .choice,
+  .name {
+    font-size: 1.2em;
+  }
 }
 
 .choice {
@@ -25,6 +58,10 @@
   font-size: 1.5em;
   color: #fff;
   margin-bottom: 20px;
+
+  @media (max-width: 768px) {
+    font-size: 1.2em;
+  }
 }
 
 .name {
@@ -33,4 +70,8 @@
   font-style: italic;
   color: #fff;
   margin-bottom: 0px;
+
+  @media (max-width: 768px) {
+    font-size: 1.2em;
+  }
 }

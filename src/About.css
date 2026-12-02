@@ -28,6 +28,11 @@
   max-width: 50%;
   height: auto;
   margin-bottom: 100px;
+  
+  
+  @media (max-width: 768px) {
+    max-width: 80%;
+  }
 }
 
 #calendar-button {

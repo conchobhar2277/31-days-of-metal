@@ -7,7 +7,7 @@ function VideoCard({color, youtubeId, videotitle, choice, name}: {color: string,
             <h1 className="name">{name}'s favorite track</h1>
             <p className="choice">{choice}</p>
             <h2 className="video-title">{videotitle}</h2>
-            <YouTube videoId={youtubeId} />
+            <YouTube className="videoI" videoId={youtubeId} />
         </div>
     );
 }
