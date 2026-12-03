@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import ronnieimg from "./assets/ronnie.png"; //Funny
-import albumcover from "./assets/Album-Covers/RIB.webp";
-import logo from "./assets/logos/slayer-logo.webp";
+import albumcover from "./assets/Album-Covers/SOP.jpg";
+import logo from "./assets/logos/deathlogo.png";
 import Card from "./Card";
 import VideoCard from "./VideoCard";
 import "./Home.css";
@@ -14,25 +14,24 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const benBlog = `For our Thrash Metal day we decided to celebrate 40 years of Reign In Blood, Slayer’s third album that, to many, is hailed as their best. I would personally like to attribute this accolade solely to vocalist Tom Ayara’s iconic scream in the opening track, “Angel Of Death” but we all know that would be inaccurate. This album provides more punch than just about every metal installment before it, in a mere 29-minute package. There seemed to be this fight for speed at the time, as Metallica’s historic release Master Of Puppets had hit the shelves less than a year prior, with whirlwind tracks like “Battery” and at the time of recording, Slayer was in a heated feud with Napalm Death over a claim that ND could play much faster. This led to the speedy track, “Necrophobic.” To peek back at the meaning of Thrash Metal, it is no surprise that the status of these bands leaned heavily on how fast they could play. 
-I was hit by the power of Slayer through their following album, South Of Heaven, in which the band would take a swing at slowing things down. I do not recall what state of mind I was in at the time, but regardless, I was blown away. Contrary to many of the metal albums I had heard in my past, Slayer was able to create a very distinct soundscape, immediately immersing me in the hellscape formed in their mind. Compared to their brothers in the big four (Metallica, Megadeth and Anthrax) Slayer always seemed to stand out to me. They had to be the most hardcore, the most demon-like. They’ve shoveled this bad-boy attitude into the modern day, coming under more recent scrutiny for “mistreating” their fanbase. Which leads me to my next point.
-As a jam-band fan, I have always put a lot of affection towards the communities that surround these groups, no matter the genre. A strong fanbase can promote and extend the legend of these musicians, and completely change what the band’s live environment looks like. Slayer had a wildly devoted fanbase, and still does. The staple call for a fan, no matter if the band is playing or not, is to just shout “SLAYER!” A ritual that, while hilarious to the outsider, is very much a real reflex of dedication. 
-To close, Reign In Blood finds itself at the great crossroads for Slayer. They were finally in the mainstream, and every decision that would follow was now in the eyes of the mass audience. The production alone (which was partially done by Rick Rubin) is a great representation of their focus on a tight product. Thrash was not just fast-noise. It now had nuance and style, without sacrificing what every fan truly desires, to wring their necks out headbanging to “Jesus Saves.” That’s Slayer for y’all.`;
+  const benBlog = `Contrary to popular belief, the term “Death Metal” did not stem from the Florida band. Rather, it developed alongside their rise. The first major use of the term came from the band Possessed’s 1984 demo titled Death Metal. Regardless, it is difficult to associate any trailblazer more with the subgenre than DEATH. In their tenure, they were not the front-runners of their company, at least compared to metal giants like Judas Priest, Metallica and the like. It wouldn’t be till years after the passing of frontman Chuck Shuldiner that they would achieve their icon status that we now plaster on battlejackets everywhere. Today we are talking about the final addition in that legacy.
+Admittedly, I had not listened to Death’s 7th and last album, “The Sound of Perseverance” until just this week. Upon first listen I immediately was taken aback by bassist Scott Clendenin’s progressive instrumentals, shaping a much different sound compared to the previous Death releases. After further research it turns out this decision was really made in the creation of Chuck’s side project Control Denied Roots, which developed tracks like “Spirit Crusher” and “Bite The Pain.” The most obvious divergence from the norm in this album is the surprisingly clear vocals. Death, like other underground metal projects of the era, were turning boys into men with scream-driven vocals that are seemingly unintelligible to the fresh ear. By doing that, they forged a crossroads where listeners had to decide how intense they wanted their listening experience to be. Those brave enough to venture into this abrasive style have found a plethora of great metal music in the modern day, a form almost completely unique to this subgenre. This album still pays respect to the thrash and hair metal influences of the band, while innovating on a style they practically invented, a true metal masterpiece.
+But this last album acted as the echo of Chuck Shuldiner’s long goodbye, for a couple years earlier he would develop an inescapable brain tumor that would unfortunately be his match. Rather than ringing in the towel Shuldiner raced against the clock to put out his last couple of projects. So the sound of perseverance IS the album, it is the ringing of his guitar and iconic scream. It is Chuck's giant f**k you to his sickness, and his pledge to the music that made him. We can argue over what album, or version of the band is the heaviest, but there is no doubt that this final album is the most powerful. Long live DEATH`;
 
-  const connorBlog = `I have never done speed before. I will never do speed in my life.
-However, if someone came up to me and asked what album I think could epitomize the feeling of shooting speed, I would say 3 words.
-Reign.
-In.
-Blood.
-Now, let’s take a minute to talk about thrash metal. Thrash metal is defined by Cambridge Dictionary as “a very fast type of heavy metal music, that also has some features of punk rock”, but that is both entirely vague and cannot fully encapsulate a sub-genre so important to the introduction of metal into the mainstream. Now thrash metal by my account is…
-A very fast type of metal, that also has some features of punk rock.
-Yep. That’s what it is. 
-It’s a sprawling combination of pulsating drum patterns below a raging sea of wiring guitar parts and notably high pitched vocal screaming. If you kept up with 31 Days of Punk back in 2025, Benjamin and I highlighted punk’s absurdity when it came to musical direction, keeping listeners on their toes and trying not to blend into “just noise”. This is mirrored in the signature speeds and tempo changes of thrash metal. Now it would be deemed offensive to die hard fans of either genre to tie similarities between the two, but 80s punk and thrash from a musical, lyrical, and social stance were not so different as their followers wanted to make it seem.
-Now what’s different then? Well, this is metal at the end of the day, and while it has its fair share of blows directed at Reagan, social inequalities, economic disparity, along with perspectives on youth angst, they took inspiration from the dark imagery of their predecessors and etched lyrics often involving satanic rituals, demons, war, religion, and death. This was what hooked the angry, the frustrated, the rebellious, and the curious to (not dissimilar to punk) give themselves to the music and bang heads with their like-minded companions in clubs around the world. It is the iconic movement that sparked the dinner table arguments of “Who’s the best of the big four?”, “Do you really prefer the politically charged 'Master of Puppets' over the masterpiece that is 'Ride the Lightning'?”, “Is Dave Mustaine better than Kirk Hammett?”, and of course the end of meal toast to what is often described as the greatest thrash metal album of all time,
-Reign in Blood, by Slayer.
-28 minutes and 55 seconds. That’s the length of this monument in metal history, almost as if they continued to record until they physically couldn’t play it faster. But they didn’t do that of course. In fact, this album was co-produced by Rick Rubin, serving as Slayer’s 3rd entry into their discography, and would also be the first album recorded by a non hip-hop group at def jam records. Released on January 1st, 1986, the album features 10 colossal tracks that packs every punch the tag team of Kerry King and Jeff Hanneman wanted to throw. A notable feature of the album is its distinct lack of reverb, which Rubin ultimately used as a way to shape the sound and keep the album length compact, focusing primarily on the speed and clear tone of the riffs and vocals. A crowd favorite is the legendary scream Tom Araya cries at the beginning of the album which was said to be “instinctive” and according to interviews, was his first take. The album would go on to be certified gold by sales figures, now ranging within the 700,000 rangefor copies sold just in the US.
-Slayerrrrrrrrr!!! I fell in love with Slayer through their 1988 release, 'South of Heaven', but after experiencing this album front to back, it’s gonna be hard to choose a favorite. It truly finds its way to stay consistent in that awesome “thrashing” sound, while also keeping every track distinct enough so as not to mull them over as a lazy blend of noise. It’s the perfect record to turn your speaker up past the max and punch a hole through the wall, and all the while you will be breaking your voice to lyrics of powerful criticism toward fascists beliefs, nazi experimentation, blind devotion, and as expected, dark fantastical imagery detailing the apocalypse. I mean it is simply one of the most epic, loud, unapologetic metal albums I have ever listened to, leaving me satisfied with its short run-time, but ready to turn the volume up and rip the album again.
-So happy 40th anniversary to Reign in Blood by the gods of thrash metal themselves, and with their generous hearts they offer you 29 minutes of unbridled adrenaline.`;
+  const connorBlog = `Death Metal? Like the Panchiko album?
+Yes.
+Well… no not at all.
+Death Metal. While the internet will continue to go back and forth on who created it, who coined it, and why it was Possessed back in 1984, they seem to agree that it is a genre formed from the foundations laid by Thrash Metal. By this I mean that it focuses on fast tempos, consistent, high speed, booming drum patterns (often using double kick pedals), and a spotlight on immensely technical guitar solos. However the difference also does not necessarily come from song writing. In fact, while it may be hard to believe after listening through Slayer’s, Reign in Blood, Death Metal prides itself on heavy transitions in its musical formula, both instrumentally, and (more prominently), vocally. This is how we as listeners got to a point of experiencing low, growling, guttural noises mixed with intense screeching to hone in on this “evil” sound within metal, that some would draw to demons from another world, and others would say is just unintelligible. Regardless, it is an interesting sub-genre, and has only grown in popularity since its arrival in the mid-80s.
+But in all the Death metal wannabee songwriters who think they’ve perfected their poetry, or leads who can out-scream an Aztec death whistle, there is a king they bow down to.
+Death.
+Taking the metal world by storm from their beginnings in Florida, the likes of Rick Rozz’s backing string parts and Kam Lee’s monstrous drums were the heavy arch of what would be held up by the keystone that is Chuck Schuldiner. A name that rings throughout rock n’ roll history, Chuck was a young Mozart of the guitar, and had a voice that sent shivers down the spines of an audience, with quotes stating, “Extreme music, more specifically the death metal sub-genre, would cease to exist without the musical brilliance of Chuck Schuldiner.” He was known to have high standards in the studio, and was praised for his remarkable technique and speed on the guitar, used to record 7 studio albums. None of which are as clearly distinct, nor exhibit the full, powerful, true extent of their musical talent, as the final Death album: 
+The Sound of Perseverance.
+Peeling back the layers of this album and moving past the intricacies of its sprawling network of sounds, it is at its core a poetic expression of internal struggle and the search for optimism in a world that wants to strip it away. The Sound of Perseverance was a combination of work Chuck had written for music not intended for Death, but written for his separate project, Control Denied. Some of these tracks including crowd favorites like “Spirit Crusher” would eventually end up being reimagined and adapted to record for the 9 track album. Released in 1998, it runs for around 56 minutes and features Shannon Hamm on guitars, Scott Clendenin on bass, and Richard Christy on drums. Funny enough, the most contested point surrounding this album is its sub-genre, with some saying it is death metal with a touch of prog influence, and some going as far to say it is a progressive metal album with streams of heavy metal woven in. No matter the box you want to put it in, it is at the end of the day, a Death album, and the final one at that. 
+Chuck Schuldiner would get diagnosed with Brain cancer shortly after its release, tragically passing away on December 13th, 2001 at the age of 34.
+It is inspiring, dedicating your all to a craft. Honing and perfecting it to a point that you are indisputably a master of the domain in which you work. It makes each strike of a string feel calculated to fit the greater puzzle, and as the backing lows of the drums and cries of the guitar get the head banging, it is hard not to pause and truly listen to the music in an intentional way. By that I mean I truly had to stop what I was doing and pick apart the languages being conveyed within each song. It feels like you are listening to 9 operas at once, which to anyone should seem frustrating and confusing, but they are able to direct it in such a way that it all just makes sense. Rather than idly listen while working out or studying, Death makes a compelling case to grab the attention of their listeners. It impressed me, and absolutely exceeded my expectations especially coming from a background of loving Death’s earlier albums like Symbolic and knowing their capabilities as a band. You really can hear how Chuck puts everything into his vocal performance, and with that the instrumentals follow. 
+We still have a lot of the month left and I am more than excited to cover some incredibly talented artists with equally impressive albums, however I can tell you now that on January 1st if you ask me what album was my personal favorite, it’d be hard not to choose this one.
+“There are no limits, you are only limited by however far you want to be limited”
+- Chuck Schuldiner`;
 
   return (
     <>
@@ -80,8 +79,8 @@ So happy 40th anniversary to Reign in Blood by the gods of thrash metal themselv
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre="Thrash Metal"
-            text="Reign in Blood"
+            subgenre="Death Metal"
+            text="The Sound of Perseverance"
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
@@ -109,16 +108,16 @@ So happy 40th anniversary to Reign in Blood by the gods of thrash metal themselv
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="Y9twE4m8yUg"
-            videotitle="Necrophobic (Live 1986)"
-            choice="Necrophobic"
+            youtubeId="eMk293V70yA"
+            videotitle="DEATH - Voice of the Soul - This Changed My View of Metal"
+            choice="Voice of the Soul"
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="mK5aLPy8zJs"
-            videotitle="Jesus Saves (Live from New York)"
-            choice="Jesus Saves"
+            youtubeId="yFVgqqs9xUs"
+            videotitle="Death's Painkiller Is MORE Than Just A Cover Song"
+            choice="Painkiller"
             name="Connor"
           />
         </section>
@@ -127,7 +126,7 @@ So happy 40th anniversary to Reign in Blood by the gods of thrash metal themselv
 
         <section id="spotify">
           <a
-            href="https://open.spotify.com/album/2DumvqHl78bNXuvU9kQfPN"
+            href="https://open.spotify.com/album/3nzco1DtIlc7ws5Cy0wvl9"
             target="_blank"
             rel="noopener noreferrer"
           >

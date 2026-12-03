@@ -6,6 +6,7 @@ import { useNavigate } from "react-router-dom";
 import ronnie from "./assets/ronnie.png";
 import sabbath from "./assets/Album-Covers/Sabbath1.jpg";
 import slayer from "./assets/Album-Covers/RIB.webp";
+import death from "./assets/Album-Covers/SOP.jpg";
 import mark from "./assets/markW.png";
 
 function Calendar() {
@@ -32,8 +33,8 @@ function Calendar() {
             <section id="calendar-section">
                 <div id="calendar">
                     <CalenderEntry title="12/01/31" img={sabbath} onClick={() => navigate("/sabbath1")} />
-                    <CalenderEntry title="12/02/31" img={slayer} onClick={() => navigate("/")} />
-                    <CalenderEntry title="12/03/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/02/31" img={slayer} onClick={() => navigate("/reigninblood")} />
+                    <CalenderEntry title="12/03/31" img={death} onClick={() => navigate("/")} />
                     <CalenderEntry title="12/04/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/05/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/06/31" img={mark} onClick={() => navigate("")} />
