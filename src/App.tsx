@@ -6,6 +6,7 @@ import Calendar from "./Calendar";
 import Honorable from "./honorable";
 import Sabbath1 from "./Days/Sabbath1";
 import ReignInBlood from "./Days/ReignInBlood";
+import Death from "./Days/Death";
 
 
 
@@ -21,7 +22,7 @@ function App() {
         <Route path="/calendar" element={<Calendar />} />
         <Route path="/sabbath1" element={<Sabbath1 />} />
         <Route path="/reigninblood" element={<ReignInBlood />} />
-        
+        <Route path="/death" element={<Death />} />
       </Routes>
     </>
   );

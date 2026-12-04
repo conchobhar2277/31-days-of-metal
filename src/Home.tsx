@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import ronnieimg from "./assets/ronnie.png"; //Funny
-import albumcover from "./assets/Album-Covers/SOP.jpg";
-import logo from "./assets/logos/deathlogo.png";
+import albumcover from "./assets/Album-Covers/TT.jpg";
+import logo from "./assets/logos/skourge.png";
 import Card from "./Card";
 import VideoCard from "./VideoCard";
 import "./Home.css";
@@ -14,24 +14,20 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const benBlog = `Contrary to popular belief, the term “Death Metal” did not stem from the Florida band. Rather, it developed alongside their rise. The first major use of the term came from the band Possessed’s 1984 demo titled Death Metal. Regardless, it is difficult to associate any trailblazer more with the subgenre than DEATH. In their tenure, they were not the front-runners of their company, at least compared to metal giants like Judas Priest, Metallica and the like. It wouldn’t be till years after the passing of frontman Chuck Shuldiner that they would achieve their icon status that we now plaster on battlejackets everywhere. Today we are talking about the final addition in that legacy.
-Admittedly, I had not listened to Death’s 7th and last album, “The Sound of Perseverance” until just this week. Upon first listen I immediately was taken aback by bassist Scott Clendenin’s progressive instrumentals, shaping a much different sound compared to the previous Death releases. After further research it turns out this decision was really made in the creation of Chuck’s side project Control Denied Roots, which developed tracks like “Spirit Crusher” and “Bite The Pain.” The most obvious divergence from the norm in this album is the surprisingly clear vocals. Death, like other underground metal projects of the era, were turning boys into men with scream-driven vocals that are seemingly unintelligible to the fresh ear. By doing that, they forged a crossroads where listeners had to decide how intense they wanted their listening experience to be. Those brave enough to venture into this abrasive style have found a plethora of great metal music in the modern day, a form almost completely unique to this subgenre. This album still pays respect to the thrash and hair metal influences of the band, while innovating on a style they practically invented, a true metal masterpiece.
-But this last album acted as the echo of Chuck Shuldiner’s long goodbye, for a couple years earlier he would develop an inescapable brain tumor that would unfortunately be his match. Rather than ringing in the towel Shuldiner raced against the clock to put out his last couple of projects. So the sound of perseverance IS the album, it is the ringing of his guitar and iconic scream. It is Chuck's giant f**k you to his sickness, and his pledge to the music that made him. We can argue over what album, or version of the band is the heaviest, but there is no doubt that this final album is the most powerful. Long live DEATH`;
+  const benBlog = `Taking it down to H-town, our home base, with genre-blending metal group SKOURGE and their 2023 debut album Torrential Torment. Beyond just being from Houston, this album was an appropriate pick based on our blog history, as it conveniently mixes Hardcore/punk with the sounds of death and thrash metal. The lineup includes members from other projects such as Narrow Head and Fugitive, both of which come from Dallas. 
+Unsurprisingly, this album packs a strong punch, leaving zero room for air. Clocking in under 30 minutes is an impressive feat alone, but on an 11 track project it feels like they themselves are trying to drown you with the product, which is a weird way to describe this album. Rather than leaning on technicality and flashy solos, the songs allow for a major juxtaposition between chunky bass and piercing guitar tone. I firmly enjoyed listening to it to say the least. Nothing about the album feels overly invasive, and there was no point in which I wanted to pause or take a breather. Vocalist Seth Gilmore (Fugitive) may have my favorite growl that I have ever heard, convincing me that he might actually be the demon drawn out on the cover (Joe Chatt art). 
+To harp more on its delivery, I am often cautious of metal that sounds like “too much.” A subjective standpoint of course but like many others this abrasive sound sometimes feels like a blanket over any sort of instrumental impression that I might gain as a listener. I am pleased to find that this album treads that line well between what is noisy, and what is clear. 
+This album was in the rafters for about ten years, as the band started playing in 2013 with various EP releases over the course of the 2010’s. A common theme we will explore over this month is the incredible community aspect of this music, given its dark themes. This album, to me, represents all the dark parts of daily life, whether it be hunger, sickness, financial distress, etc. but not without its silver lining, that we are all here together, and that these struggles are part of the shared human experience. I don’t want to make my interpretation of this album seem more pompous than it really is. Torrential Torment is badass, so go listen to it.`;
 
-  const connorBlog = `Death Metal? Like the Panchiko album?
-Yes.
-Well… no not at all.
-Death Metal. While the internet will continue to go back and forth on who created it, who coined it, and why it was Possessed back in 1984, they seem to agree that it is a genre formed from the foundations laid by Thrash Metal. By this I mean that it focuses on fast tempos, consistent, high speed, booming drum patterns (often using double kick pedals), and a spotlight on immensely technical guitar solos. However the difference also does not necessarily come from song writing. In fact, while it may be hard to believe after listening through Slayer’s, Reign in Blood, Death Metal prides itself on heavy transitions in its musical formula, both instrumentally, and (more prominently), vocally. This is how we as listeners got to a point of experiencing low, growling, guttural noises mixed with intense screeching to hone in on this “evil” sound within metal, that some would draw to demons from another world, and others would say is just unintelligible. Regardless, it is an interesting sub-genre, and has only grown in popularity since its arrival in the mid-80s.
-But in all the Death metal wannabee songwriters who think they’ve perfected their poetry, or leads who can out-scream an Aztec death whistle, there is a king they bow down to.
-Death.
-Taking the metal world by storm from their beginnings in Florida, the likes of Rick Rozz’s backing string parts and Kam Lee’s monstrous drums were the heavy arch of what would be held up by the keystone that is Chuck Schuldiner. A name that rings throughout rock n’ roll history, Chuck was a young Mozart of the guitar, and had a voice that sent shivers down the spines of an audience, with quotes stating, “Extreme music, more specifically the death metal sub-genre, would cease to exist without the musical brilliance of Chuck Schuldiner.” He was known to have high standards in the studio, and was praised for his remarkable technique and speed on the guitar, used to record 7 studio albums. None of which are as clearly distinct, nor exhibit the full, powerful, true extent of their musical talent, as the final Death album: 
-The Sound of Perseverance.
-Peeling back the layers of this album and moving past the intricacies of its sprawling network of sounds, it is at its core a poetic expression of internal struggle and the search for optimism in a world that wants to strip it away. The Sound of Perseverance was a combination of work Chuck had written for music not intended for Death, but written for his separate project, Control Denied. Some of these tracks including crowd favorites like “Spirit Crusher” would eventually end up being reimagined and adapted to record for the 9 track album. Released in 1998, it runs for around 56 minutes and features Shannon Hamm on guitars, Scott Clendenin on bass, and Richard Christy on drums. Funny enough, the most contested point surrounding this album is its sub-genre, with some saying it is death metal with a touch of prog influence, and some going as far to say it is a progressive metal album with streams of heavy metal woven in. No matter the box you want to put it in, it is at the end of the day, a Death album, and the final one at that. 
-Chuck Schuldiner would get diagnosed with Brain cancer shortly after its release, tragically passing away on December 13th, 2001 at the age of 34.
-It is inspiring, dedicating your all to a craft. Honing and perfecting it to a point that you are indisputably a master of the domain in which you work. It makes each strike of a string feel calculated to fit the greater puzzle, and as the backing lows of the drums and cries of the guitar get the head banging, it is hard not to pause and truly listen to the music in an intentional way. By that I mean I truly had to stop what I was doing and pick apart the languages being conveyed within each song. It feels like you are listening to 9 operas at once, which to anyone should seem frustrating and confusing, but they are able to direct it in such a way that it all just makes sense. Rather than idly listen while working out or studying, Death makes a compelling case to grab the attention of their listeners. It impressed me, and absolutely exceeded my expectations especially coming from a background of loving Death’s earlier albums like Symbolic and knowing their capabilities as a band. You really can hear how Chuck puts everything into his vocal performance, and with that the instrumentals follow. 
-We still have a lot of the month left and I am more than excited to cover some incredibly talented artists with equally impressive albums, however I can tell you now that on January 1st if you ask me what album was my personal favorite, it’d be hard not to choose this one.
-“There are no limits, you are only limited by however far you want to be limited”
-- Chuck Schuldiner`;
+  const connorBlog = `While Benjamin and I are from a northern suburb of Houston that most would definitely not consider a part of the city, we take a lot of pride in H-Town and the seemingly infinite amount of musical talent it provides to the world from every genre in the book. 
+So today is one dedicated to the city we like to call home.
+Skourge is a group that the people just can't decide what box to put in. Some say hardcore, some say Thrash, some even say Death but the grand majority would say they are a crossover between all 3, which is very apparent in their music. 
+Formed in 2014, these guys have been slashing their way through the underground scene around the city and state, and while doing that the members, including Seth Gilmore, Chainey Lim, Jacob Duarte, and Carson Wilcox have been participating in other projects like Narrow Head and Fugitive, bringing their collective experience back to elevate Skourge to new heights. This is exhibited on their 2023 release:
+Torrential Torment
+A high octane, heavy, corrupted, gritty, fast punch in the face of an album which interestingly enough, you can truly pick out those distinct sub-genres and the band’s equally as interesting take on blending elements from each. Like we have talked about in previous days, those fast guitar parts and heavy lows of the drums and distorted bass make up an atmosphere that when paired with themes of the dark apocalypse and rebellion would definitely spark the opening of pits around the state of Texas. It booms in your ears and shakes your head, but you’ll still appreciate the sheer power behind its vocal melodies.
+I personally can’t be more proud of these boys from Houston, which gave me a fun 29 minutes of jumping around my room and throwing my head back and forth while I put off studying for finals. It gives similar vibes to albums like Reign in Blood in the sense that it wants to build a particular space for listeners, and that is done through its amazing production along with its impressive instrumentals. 
+If you are looking for a hardcore album, this is you. If you are looking for a death or thrash metal album, this is you. If you are just looking for something to unapologetically rock out in your room to the fullest extent possible, this is you.
+Hell yeah Houston.`;
 
   return (
     <>
@@ -79,8 +75,8 @@ We still have a lot of the month left and I am more than excited to cover some i
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre="Death Metal"
-            text="The Sound of Perseverance"
+            subgenre="Houston"
+            text="Torrential Torment"
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
@@ -108,16 +104,16 @@ We still have a lot of the month left and I am more than excited to cover some i
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="eMk293V70yA"
-            videotitle="DEATH - Voice of the Soul - This Changed My View of Metal"
+            youtubeId="NtVcKwZxq3E"
+            videotitle="None Available :("
             choice="Voice of the Soul"
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="yFVgqqs9xUs"
-            videotitle="Death's Painkiller Is MORE Than Just A Cover Song"
-            choice="Painkiller"
+            youtubeId="NtVcKwZxq3E"
+            videotitle="None Available :("
+            choice="Flagellation"
             name="Connor"
           />
         </section>
@@ -126,7 +122,7 @@ We still have a lot of the month left and I am more than excited to cover some i
 
         <section id="spotify">
           <a
-            href="https://open.spotify.com/album/3nzco1DtIlc7ws5Cy0wvl9"
+            href="https://open.spotify.com/album/15oMALMnWU9JcWxrEmCn8s"
             target="_blank"
             rel="noopener noreferrer"
           >
