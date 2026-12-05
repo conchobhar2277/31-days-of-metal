@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import ronnieimg from "./assets/ronnie.png"; //Funny
-import albumcover from "./assets/Album-Covers/TT.jpg";
-import logo from "./assets/logos/skourge.png";
+import albumcover from "./assets/Album-Covers/SC.jpg";
+import logo from "./assets/logos/JP.webp";
 import Card from "./Card";
 import VideoCard from "./VideoCard";
 import "./Home.css";
@@ -14,20 +14,18 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const benBlog = `Taking it down to H-town, our home base, with genre-blending metal group SKOURGE and their 2023 debut album Torrential Torment. Beyond just being from Houston, this album was an appropriate pick based on our blog history, as it conveniently mixes Hardcore/punk with the sounds of death and thrash metal. The lineup includes members from other projects such as Narrow Head and Fugitive, both of which come from Dallas. 
-Unsurprisingly, this album packs a strong punch, leaving zero room for air. Clocking in under 30 minutes is an impressive feat alone, but on an 11 track project it feels like they themselves are trying to drown you with the product, which is a weird way to describe this album. Rather than leaning on technicality and flashy solos, the songs allow for a major juxtaposition between chunky bass and piercing guitar tone. I firmly enjoyed listening to it to say the least. Nothing about the album feels overly invasive, and there was no point in which I wanted to pause or take a breather. Vocalist Seth Gilmore (Fugitive) may have my favorite growl that I have ever heard, convincing me that he might actually be the demon drawn out on the cover (Joe Chatt art). 
-To harp more on its delivery, I am often cautious of metal that sounds like “too much.” A subjective standpoint of course but like many others this abrasive sound sometimes feels like a blanket over any sort of instrumental impression that I might gain as a listener. I am pleased to find that this album treads that line well between what is noisy, and what is clear. 
-This album was in the rafters for about ten years, as the band started playing in 2013 with various EP releases over the course of the 2010’s. A common theme we will explore over this month is the incredible community aspect of this music, given its dark themes. This album, to me, represents all the dark parts of daily life, whether it be hunger, sickness, financial distress, etc. but not without its silver lining, that we are all here together, and that these struggles are part of the shared human experience. I don’t want to make my interpretation of this album seem more pompous than it really is. Torrential Torment is badass, so go listen to it.`;
+  const benBlog = `Before we get to the album, I want to revisit Birmingham in the late 60’s, to find a bassist named Bruno Stapenhill, who after hearing that a local band had just switched their name to Black Sabbath, suggested a makeover for his own band, taking inspiration from the Bob Dylan album John Wesley Harding, which includes a track called “The Ballad of Frankie Lee and Judas Priest” about a mysterious figure (Judas Priest) who leads Frankie Lee to his downfall. By the time legendary frontman Rob Halford joined, the name was solidified. 
+Fast forward to 1978, the band is giving themselves yet another makeover, this time in terms of style. Rather than focussing on darker blues/prog music, they began experimenting with tempo and a much heavier sound. It is the only album that every member has writing credits on, likely leading to this new, very different direction for the band. Of course, this album would reach national fame in their 1990 lawsuit which insisted that subliminal messaging in the cover of Spooky Tooth’s, “Better By You, Better Than Me” led two teenagers to shoot themselves. One unfortunately succeeding and the other permanently disfiguring himself. The outcome of this case would critically shape the public's perception of Metal music and its influence on the youth (This is around the time of the satanic panic). The case would ultimately be dismissed, as there is no evidence to suggest that subliminal messaging in various LP recordings is real (I would highly suggest checking out the documentary series “Into The Void” which has an episode going over this).
+My thoughts? This album is an unsung masterpiece in Metal music, defining a new era for the subgenre that would lead to thrash and speed gods. In tracks like “Beyond the Realms of Death” and “Fire Burns Below,” there is a clear soundscape that the band is trying to form, leading me to space out and fall in the trance of the Judas Priest. This is all without sacrificing the fist pumping reaction I get when listening to any Priest song. Beyond the music, this is one of my all time favorite Metal album covers and titles. Stained Class, what a statement.
+`;
 
-  const connorBlog = `While Benjamin and I are from a northern suburb of Houston that most would definitely not consider a part of the city, we take a lot of pride in H-Town and the seemingly infinite amount of musical talent it provides to the world from every genre in the book. 
-So today is one dedicated to the city we like to call home.
-Skourge is a group that the people just can't decide what box to put in. Some say hardcore, some say Thrash, some even say Death but the grand majority would say they are a crossover between all 3, which is very apparent in their music. 
-Formed in 2014, these guys have been slashing their way through the underground scene around the city and state, and while doing that the members, including Seth Gilmore, Chainey Lim, Jacob Duarte, and Carson Wilcox have been participating in other projects like Narrow Head and Fugitive, bringing their collective experience back to elevate Skourge to new heights. This is exhibited on their 2023 release:
-Torrential Torment
-A high octane, heavy, corrupted, gritty, fast punch in the face of an album which interestingly enough, you can truly pick out those distinct sub-genres and the band’s equally as interesting take on blending elements from each. Like we have talked about in previous days, those fast guitar parts and heavy lows of the drums and distorted bass make up an atmosphere that when paired with themes of the dark apocalypse and rebellion would definitely spark the opening of pits around the state of Texas. It booms in your ears and shakes your head, but you’ll still appreciate the sheer power behind its vocal melodies.
-I personally can’t be more proud of these boys from Houston, which gave me a fun 29 minutes of jumping around my room and throwing my head back and forth while I put off studying for finals. It gives similar vibes to albums like Reign in Blood in the sense that it wants to build a particular space for listeners, and that is done through its amazing production along with its impressive instrumentals. 
-If you are looking for a hardcore album, this is you. If you are looking for a death or thrash metal album, this is you. If you are just looking for something to unapologetically rock out in your room to the fullest extent possible, this is you.
-Hell yeah Houston.`;
+  const connorBlog = `Released at the end of the 70s, Priest had already invaded the United States’ population of angry youngsters with their gloomy 1974 debut, Rocka Rolla, and their roaring second album, Sin After Sin. So what makes this 3rd album so different? 
+Well, other than a more experienced band coming out with 10 tracks fitted with some of the dirtiest guitar solos and craziest drum rolls to come out of the 70s, Stained Class would be the main topic of a 1985 tragedy, eventually moving to threaten freedom of speech within music across the country. 
+In Nevada, year 1985, two young men had formed a suicide pact after heavy drug and alcohol consumption. While one had gone through with the pact, the other had lived, although having disfigured his face in the attempt. This would lead to a lawsuit being filed by the families of the boys in 1986, citing that they had been listening to Stained Class before the incident and were encouraged to perform such actions through subliminal messaging, particularly within Priest’s cover of “Better By You, Better Than Me”. They had also made note of the album cover, which they claimed features an individual being shot through the head (although the artist behind it revealed it is an metallic android with a beam of light shooting through it). Now the reason this wasn’t immediately thrown out as protection under freedom of speech was that the family’s lawyers had a sound engineer and psychologist argue that you could hear the message “Do it” multiple times throughout the song within a slowed down, computer enhanced version of the track. The psychologist had said these kinds of cues could have prompted the boys to make such actions. The case would last for around 3 and half years with the actual trial and verdict coming in 1990 and lasting around 6 weeks, ultimately ruling in favor of CBS Records and Judas Priest finding that the plaintiffs could not produce evidence to suggest intentional subliminal messaging that would cause the death. 
+This is a wildly interesting case, and it stood to change freedom of speech around the country, given one could distort a recording and argue that it was this subliminal messaging that affected their actions or others’. I highly recommend looking more into it if you are interested (Hulu has a docu-series, “Into the Void”, which has an entire episode focused on this case).
+Now for my personal thoughts on the record, righteous doesn’t even begin to describe it. Rob Halford (as he continues to do to this day) pierces the soul with his electric voice, and is possibly the only lead on the planet that can truly soothe your mind over such aggressive patterns that would normally send it spiraling into madness. It doesn’t just hook you in with the first 20 seconds of chaotically perfect drum rolls and guitar riffs (Exciter), but it keeps you there with the melodic chords of poetic ballads detailing the afterlife (Beyond the Realms of Death). I mean I just get goosebumps even thinking about it, and as I mentioned earlier, you still get that clear-as-day metal feel with subtle homages to their proto-metal British colleagues. 
+It is almost a shame we are covering this album so early on because it is just too good not to save till the end, but then again, it’s just too exciting not to become impatient to experience it.
+`;
 
   return (
     <>
@@ -75,8 +73,8 @@ Hell yeah Houston.`;
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre="Houston"
-            text="Torrential Torment"
+            subgenre="British"
+            text="Stained Class"
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
@@ -104,16 +102,16 @@ Hell yeah Houston.`;
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="NtVcKwZxq3E"
+            youtubeId="DeTO9MmVch8"
             videotitle="None Available :("
-            choice="Voice of the Soul"
+            choice="Fire Burns Below"
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="NtVcKwZxq3E"
-            videotitle="None Available :("
-            choice="Flagellation"
+            youtubeId="OssCCNiRsyQ"
+            videotitle="Judas Priest - Beyond The Realms Of Death (Live Budokan 2005)"
+            choice="Beyond the Realms of Death"
             name="Connor"
           />
         </section>
@@ -122,7 +120,7 @@ Hell yeah Houston.`;
 
         <section id="spotify">
           <a
-            href="https://open.spotify.com/album/15oMALMnWU9JcWxrEmCn8s"
+            href="https://open.spotify.com/album/0v6FGuCgvRotTNL1KoX297"
             target="_blank"
             rel="noopener noreferrer"
           >
