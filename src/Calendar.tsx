@@ -9,6 +9,7 @@ import slayer from "./assets/Album-Covers/RIB.webp";
 import death from "./assets/Album-Covers/SOP.jpg";
 import TT from "./assets/Album-Covers/TT.jpg";
 import SC from "./assets/Album-Covers/SC.jpg";
+import Roots from "./assets/Album-Covers/Roots.jpg";
 import mark from "./assets/markW.png";
 
 function Calendar() {
@@ -38,8 +39,8 @@ function Calendar() {
                     <CalenderEntry title="12/02/31" img={slayer} onClick={() => navigate("/reigninblood")} />
                     <CalenderEntry title="12/03/31" img={death} onClick={() => navigate("/death")} />
                     <CalenderEntry title="12/04/31" img={TT} onClick={() => navigate("/skourge")} />
-                    <CalenderEntry title="12/05/31" img={SC} onClick={() => navigate("/")} />
-                    <CalenderEntry title="12/06/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/05/31" img={SC} onClick={() => navigate("/priest")} />
+                    <CalenderEntry title="12/06/31" img={Roots} onClick={() => navigate("/")} />
                     <CalenderEntry title="12/07/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/08/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/09/31" img={mark} onClick={() => navigate("")} />

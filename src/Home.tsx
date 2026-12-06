@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import ronnieimg from "./assets/ronnie.png"; //Funny
-import albumcover from "./assets/Album-Covers/SC.jpg";
-import logo from "./assets/logos/JP.webp";
+import albumcover from "./assets/Album-Covers/Roots.jpg";
+import logo from "./assets/logos/Sep.png";
 import Card from "./Card";
 import VideoCard from "./VideoCard";
 import "./Home.css";
@@ -14,17 +14,17 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const benBlog = `Before we get to the album, I want to revisit Birmingham in the late 60’s, to find a bassist named Bruno Stapenhill, who after hearing that a local band had just switched their name to Black Sabbath, suggested a makeover for his own band, taking inspiration from the Bob Dylan album John Wesley Harding, which includes a track called “The Ballad of Frankie Lee and Judas Priest” about a mysterious figure (Judas Priest) who leads Frankie Lee to his downfall. By the time legendary frontman Rob Halford joined, the name was solidified. 
-Fast forward to 1978, the band is giving themselves yet another makeover, this time in terms of style. Rather than focussing on darker blues/prog music, they began experimenting with tempo and a much heavier sound. It is the only album that every member has writing credits on, likely leading to this new, very different direction for the band. Of course, this album would reach national fame in their 1990 lawsuit which insisted that subliminal messaging in the cover of Spooky Tooth’s, “Better By You, Better Than Me” led two teenagers to shoot themselves. One unfortunately succeeding and the other permanently disfiguring himself. The outcome of this case would critically shape the public's perception of Metal music and its influence on the youth (This is around the time of the satanic panic). The case would ultimately be dismissed, as there is no evidence to suggest that subliminal messaging in various LP recordings is real (I would highly suggest checking out the documentary series “Into The Void” which has an episode going over this).
-My thoughts? This album is an unsung masterpiece in Metal music, defining a new era for the subgenre that would lead to thrash and speed gods. In tracks like “Beyond the Realms of Death” and “Fire Burns Below,” there is a clear soundscape that the band is trying to form, leading me to space out and fall in the trance of the Judas Priest. This is all without sacrificing the fist pumping reaction I get when listening to any Priest song. Beyond the music, this is one of my all time favorite Metal album covers and titles. Stained Class, what a statement.
+  const benBlog = `Just like our last blog, “31 Days of Punk,” this year we decided to use one of our international picks to celebrate our late grandmother, who was from Brazil. If the end of that sentence did not already give it away, the band we are covering today is Sepultura, and their 1996 album Roots. The chaotic group coming from Belo Horizonte would initially be poorly received, only to later become a powerhouse in the realm of extreme/groove Metal. 
+The first spectacular element that caught my ear was in the percussion, done by Igor Cavalera (two tracks were recorded by Korn drummer David Silveria). Beyond the standard kit, Igor played other percussive instruments including the Djembe, Timbau, and a rusted propane tank. When people call this “groove-metal,” I believe that they are specifically referencing the structure that Igor builds in his rhythm section. To segway, the coolest part of this album undoubtedly is its connection to indigenous people’s of Brazil, which Sepultura did by recording and touring with the Xavante tribe. You hear the incorporation of their Datsi Wawere healing ceremony chant in the song “Itsári” (meaning “roots”). The vocals across the project are surprisingly in English, with a mixture of Portugese and the already named Xavante language, all delivered in a beastly growl by frontman Max Cavalera. This is a double-album, so in its hour and twelve minute run time you are hit with strong tracks such as “Ratamahatta” and “Ambush” that made me shake my car as I couldn’t stop headbanging. My favorite song though is the final track in the album, “Canyon Jam” which was an improvisational acoustic recording outside of Indigo Recording Studios in Malibu. Without the name, the first couple pops that hear (acoustic hits, not gunshots) provide the echo necessary for the landscape's context. This jam eventually forms into this spacious, meditative atmosphere backed up by the sounds of the night (Crickets and such). It is hypnotic in the best way possible, and a quaint way to finish off a truly epic album, both musically and culturally. 
 `;
 
-  const connorBlog = `Released at the end of the 70s, Priest had already invaded the United States’ population of angry youngsters with their gloomy 1974 debut, Rocka Rolla, and their roaring second album, Sin After Sin. So what makes this 3rd album so different? 
-Well, other than a more experienced band coming out with 10 tracks fitted with some of the dirtiest guitar solos and craziest drum rolls to come out of the 70s, Stained Class would be the main topic of a 1985 tragedy, eventually moving to threaten freedom of speech within music across the country. 
-In Nevada, year 1985, two young men had formed a suicide pact after heavy drug and alcohol consumption. While one had gone through with the pact, the other had lived, although having disfigured his face in the attempt. This would lead to a lawsuit being filed by the families of the boys in 1986, citing that they had been listening to Stained Class before the incident and were encouraged to perform such actions through subliminal messaging, particularly within Priest’s cover of “Better By You, Better Than Me”. They had also made note of the album cover, which they claimed features an individual being shot through the head (although the artist behind it revealed it is an metallic android with a beam of light shooting through it). Now the reason this wasn’t immediately thrown out as protection under freedom of speech was that the family’s lawyers had a sound engineer and psychologist argue that you could hear the message “Do it” multiple times throughout the song within a slowed down, computer enhanced version of the track. The psychologist had said these kinds of cues could have prompted the boys to make such actions. The case would last for around 3 and half years with the actual trial and verdict coming in 1990 and lasting around 6 weeks, ultimately ruling in favor of CBS Records and Judas Priest finding that the plaintiffs could not produce evidence to suggest intentional subliminal messaging that would cause the death. 
-This is a wildly interesting case, and it stood to change freedom of speech around the country, given one could distort a recording and argue that it was this subliminal messaging that affected their actions or others’. I highly recommend looking more into it if you are interested (Hulu has a docu-series, “Into the Void”, which has an entire episode focused on this case).
-Now for my personal thoughts on the record, righteous doesn’t even begin to describe it. Rob Halford (as he continues to do to this day) pierces the soul with his electric voice, and is possibly the only lead on the planet that can truly soothe your mind over such aggressive patterns that would normally send it spiraling into madness. It doesn’t just hook you in with the first 20 seconds of chaotically perfect drum rolls and guitar riffs (Exciter), but it keeps you there with the melodic chords of poetic ballads detailing the afterlife (Beyond the Realms of Death). I mean I just get goosebumps even thinking about it, and as I mentioned earlier, you still get that clear-as-day metal feel with subtle homages to their proto-metal British colleagues. 
-It is almost a shame we are covering this album so early on because it is just too good not to save till the end, but then again, it’s just too exciting not to become impatient to experience it.
+  const connorBlog = `Given a lot of the artists Benjamin and I cover on this blog are normally from America, we always enjoy spending a few days highlighting the amazing talent hailing from all corners of the earth. On top of that, today’s choice comes from our Grandmother’s birth country of Brazil! So this one is for her.
+Starting in 1984, Sepultura comes from Belo Horizonte, Brazil, and with them they bring the sweet blends of Death, Thrash, and Groove metal (a subset of thrash metal that slows down the tempo to build rhythmic riffs meant for head-banging). Sepultura was formed by the brothers, Max and Igor Cavalera and backed by Bassist Paulo Jr., who have spent the last 40+ years ripping out 15 studio albums that continue to innovate on their early raw thrash metal beginnings. While I am sure their lyrics being mostly in English have some effect on their quick integration into the collections of American metal-heads, their incredibly raw power as a group is what holds this band as legends to the world, and is truly impressive to the fullest extent. That same power, which is exemplified on their best selling album:
+Roots
+Over 2 million copies sold worldwide this icon in metal history does not just appease the masses with its pure energy, but really makes itself distinct through the integration of their native language, Portuguese, which is strung throughout the record (and my personal favorite part) along with the generous use of Brazilian percussive techniques, indigenous chants, and other traditional Brazilian folk instruments. It not only allows the world to experience the musical history of Brazil, but it also helps define the atmosphere within the album. In fact, the song “Itsári”, which is entirely indigenous chants, was recorded with the Xavante tribe from Mato Grosso, Brazil. 
+While its inclusion of traditional Brazilian instruments and sounds is undoubtedly the jewel within this metal crown, it’s hard to say I have had a more enjoyable listening experience this month thus far (I say this every time but man each day just continues to impress me so much). My immediate thoughts were “Wow this sorta has those Slipknot vibes but with only the screaming vocals of Corey Taylor”, but with Slipknot’s debut in 1999, it’s Corey Taylor who should be compared against the might that is Max Cavalera’s dominant voice. Raw, righteous, powerful, energetic, phenomenal to the nth degree, extraordinary, and that's not even scratching the surface for the listening high that I experienced from this 16 track marathon of a record. I mean it makes me want to punch through a wall and bang my hands on the dashboard to its absolutely sick drum patterns. There are not enough words in the english and portuguese dictionaries that would allow me to express my sincerest commendation of this album. 
+Down to its core I think anyone and everyone can find enjoyment from some part of this record, and Sepultura delivers such quality packaged by incredible musical direction, production, and ability, that it is undeniable they are true metal colossals.
+I love you Grandma.
 `;
 
   return (
@@ -73,8 +73,8 @@ It is almost a shame we are covering this album so early on because it is just t
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre="British"
-            text="Stained Class"
+            subgenre="International"
+            text="Roots"
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
@@ -102,16 +102,16 @@ It is almost a shame we are covering this album so early on because it is just t
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="DeTO9MmVch8"
+            youtubeId="6K8v_CUeAp4"
             videotitle="None Available :("
-            choice="Fire Burns Below"
+            choice="Canyon Jam"
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="OssCCNiRsyQ"
-            videotitle="Judas Priest - Beyond The Realms Of Death (Live Budokan 2005)"
-            choice="Beyond the Realms of Death"
+            youtubeId="NiwqRSCWw2g"
+            videotitle="Sepultura - Ratamahatta [OFFICIAL VIDEO]"
+            choice="Ratamahatta"
             name="Connor"
           />
         </section>
@@ -120,7 +120,7 @@ It is almost a shame we are covering this album so early on because it is just t
 
         <section id="spotify">
           <a
-            href="https://open.spotify.com/album/0v6FGuCgvRotTNL1KoX297"
+            href="https://open.spotify.com/album/5JjnPCfpp6redrkKpXZAs8"
             target="_blank"
             rel="noopener noreferrer"
           >
