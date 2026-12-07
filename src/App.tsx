@@ -9,6 +9,7 @@ import ReignInBlood from "./Days/ReignInBlood";
 import Death from "./Days/Death";
 import Skourge from "./Days/Skourge";
 import Priest from "./Days/Priest";
+import Sepultura from "./Days/Sepultura";
 
 
 
@@ -27,6 +28,7 @@ function App() {
         <Route path="/death" element={<Death />} />
         <Route path="/skourge" element={<Skourge />} />
         <Route path="/priest" element={<Priest />} />
+        <Route path="/sepultura" element={<Sepultura />} />
       </Routes>
     </>
   );
