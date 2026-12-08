@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import ronnieimg from "./assets/ronnie.png"; //Funny
-import albumcover from "./assets/Album-Covers/Sanshi.avif";
-import logo from "./assets/logos/RTS.png";
+import albumcover from "./assets/Album-Covers/BE.jpg";
+import logo from "./assets/logos/conan.webp";
 import Card from "./Card";
 import VideoCard from "./VideoCard";
 import "./Home.css";
@@ -14,17 +14,24 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const benBlog = `Appropriately, considering this day covers a band who has under 50,000 listeners on spotify, I really had no clue who Ripped to Shreds were till recently. Here is how google defines them: “Ripped to Shreds started in 2016 as a solo basement project by San Jose musician Andrew Lee, who blended Swedish buzzsaw death metal with Chinese history, folklore, and martial arts fiction.” Holy Mackerel, what does all that mean? Swedish Buzzsaw Metal, or Swedish Chainsaw Sounds, stems from the abrasive guitar style that shaped the Stockholm death/black metal scene in the late 80’s. Unsuprisingly, this sound is achieved by cranking all the knobs on a Boss HM-2 Heavy Metal pedal. 
-The album Sanshi, which are Taoist demon snitches that live in your body, covers topics surrounding death and the afterlife in Chinese folklore. Andrew Lee had the idea for the project after attending his grandfather's traditional Buddhist funeral, whcih sparked his interest in his own heritage. Lee writes that this album also explores his own personal juxtaposition, balancing a 9-5 day job and making death metal at night. This album also takes on another vocalist, Michael Chavez. It is essentially over 40 minutes of piercing riffs, taking you into an underworld of sound.
-I have been waiting to hear an album that gives meaning to that caricature we get of death metal in popular media. High tempo, unintelligible vocals, constant ride cymbal hits, all of it is packed in. I felt personally energized while listening to this in my bedroom, which had the interesting effect of making me type what seemed to be double the pace of my usual rhythm. The concept for this album I find absolutely fascinating, and it has only made me more interested in Chinese folklore and its heavily nuanced tradition. Of course, as American metal loves to depict Satan (just about every album this month has), the cover to Sanshi includes the King of Hell (overseeing the Ten Kings of Hell), Yanluo Wang. My favorite track, “Force Fed,” is about Meng Po’s elixir of forgetfulness, erasing the memories of souls before reincarnation. Every song, to me, is clearly defined and thought out, which is not something indicative of the company surrounding this style of music. Color me impressed, the music excites me, the concept excites me, the inspiration excites me. 1,500-2000 monthly listeners is painfully low for a project like this, so go listen.
+  const benBlog = `There is an old viking execution ritual that involves splitting a victim's ribcage from behind and pulling their lungs out like wings, this is called a Blood Eagle. The band Conan thought this would be a fitting title for their 2014 release, and I would have to agree. This album is stuffed with brutal riffs only partially masked by a mighty vocal section. Their original name for the band was going to be Elf Pizza or Pazuzu (huh?) until they settled on Conan, named after the Robert E. Howard’s infamous fantasy character, who is basically a one man army. Today’s pick was partially inspired by our father, who has always been a huge Conan fan.
+Founder Jon Davis jokingly labeled themselves as “Caveman Battle Doom,” which funny enough stuck with the fanbase. Now, considering this is a Doom Metal band that we are covering I would be remiss if I did not call attention to Black Sabbath and specifically Tony Iommi, which laid the grown work for Doom Metal to be the direct offspring. Where Iommi tuned down to C sharp, Davis tuned to drop F, which is not typical in their company. Doom Metal instrumentally focuses on a slow, choppy groove, marked in with heavy fuzz/distortion to make the listener feel the power in the music. I think of it as this: where thrash or death metal is like a machine gun, Doom metal is like a cannon. Lyrically this music spans from actual descriptions of demise, to aliens, to love. Conan took inspiration from old adventure-fantasy novels including Clash of the Titans, Jason and the Argonauts, Fire and Ice, and Lucio Fulci's Conquest.
+I am personally a sucker for this style, it is bold and I can feel it in my chest. Its tangential counterpart Stoner metal (which we will cover later) captures a similar feel as well. This album does something different in that it makes the listener feel on edge, as if you are the one being hunted. I feel a sense of dread when I listen to the first track, a 10 minute, violent depiction of a battlefield, where language is not the focus, rather it is survival. Put on Conan, and let this album transport you as well.
 `;
 
-  const connorBlog = `Step into the court of Yanluowang, and fear his mighty presence as he bestows judgement upon you.
-Out of San Jose, California comes a 4-piece Death/Black metal group that frames albums around Chinese/Taiwanese folklore (with songs including “燒冥紙 (Sacrificial Fire)" and "殭屍復活 (Horrendous Corpse Resurrection)" using traditional Chinese/Taiwanese characters) and backs their songwriting with the signature vocal bellows of Black metal. Andrew Lee, the band's founder and lead, is a Taiwanese-American who (outside and inside of the music sphere) is known for fighting against Anti-Asian hate in America, White Supremacy in metal, and other social and political topics, but apart from that he is the musical spearhead for Ripped to Shreds, crafting their songs to fit an interesting niche within metal and blending his culture to elevate it to new heights among Black metal lovers in several regions of the world (Not unlike Sepultura). Lee’s passion for metal songwriting and the band’s talent in supporting the stanzas of dark folklore with crazy chord progression followed by speedy double kick supported drum rolls is showcased masterfully on their 2024 release:
-Sanshi
-Now, being honest Black metal, similar to other sub-genre’s, is not for everyone. It infuses the same techniques and musical direction of Death metal, with very fast, low, and often hard to depict vocals which for how cool it makes an atmosphere, is not always a favorite for the average metal enjoyer (Including myself). That being said, one can truly appreciate the care and thought put behind the instrumentals from this album. For how much it might initially seem like a chaotic clump of noise, it truly does work itself to fit within the grand design of the album, and while I personally cannot understand the lyrics Lee rips through at a ridiculous pace, I can absolutely get behind the sheer awesomeness of the record's musical prowess along with the physical work and dedication it takes to sustain that kind of scratchy growl. 
-It’s impressive to put it simply.
-So go check out this up-and-coming group screaming out of the Bay Area, and face Yanluowang, the God of Death, as he decides your fate in this grim afterlife.
+  const connorBlog = `“Woah.”
+The only word to leave my mouth as “Crown of Talons” tested the structural integrity of my room with its sustained, deep, magnificent bass.
+Today we cover Doom metal. Characterized by flipping the popular structure of thrash on its head, and spotlighting the drawn out nature of each note, supporting said notes with heavy distortion. While we certainly considered some of the popular doom metal groups such as Pentagram or Electric Wizard (Stoner metal actually… which we will get to), we did a little more research into the subgenre and found the community was recommending this 3-piece band out of Liverpool by the name of “Conan”, catching my eye as I grew up hearing all about Conan the Barbarian from my Dad’s love for the original books and character (Not to mention the covers for these albums are dope. The artist is Tony Roberts and his work really encapsulates that doom metal/viking/fantasy vibe which I dig heavily; pun intended). While they would release their first full length studio album a couple years prior, their refined sound focused entirely on industrial drums and downtuned guitars, with the usual dark fantasy metal themes and Sabbath like heaviness, is fully built into their second studio album:
+Blood Eagle
+The front for Conan, Jon Davis, has gone on to talk about how Blood Eagle was not meant to have the similar “grittiness” that their first release Horseback Battle Hammer had, but rather they wanted more dynamic transitions in their sludge/doom sound. Per their interview with Metal Temple, Conan wanted it to be a more dynamic spin on Monnos (their first full length album from 2012). The record does absolutely feed into the wants of many doom metal fans, with extensive guitar setups that were clearly designed to be the background characters to the ever so prevalent distortion pedal, which is at the end of the day, the fuel for this subgenre, and does wonders for framing the many themes of this album, centering around nordic brutality and violent fantasy. 
+As for my feelings, I already let y’all know at the beginning:
+“Woah.”
+Truly the only way I can some up my initial and conclusive thoughts about the album. To be fair, it is not necessarily doing anything wildly different from other doom/stoner metal groups, nor do they lay claim to being a molder of the subgenre, but man are they good at showcasing it. It rattles the brain, it shakes the bones, and it sure as hypnotizes the soul with a gory goodness of noise, and as someone who does not tend to lean toward doom metal as an everyday listen, I could not be more excited to explore the rest of Conan’s discography in the hopes to find greater improvement upon an already spectacular performance in this record.
+Grab the biggest speaker you can find, go sit atop the highest mountain or graze a bloodied battle ground, and
+go
+check
+out
+Blood Eagle.
 `;
 
   return (
@@ -73,8 +80,8 @@ So go check out this up-and-coming group screaming out of the Bay Area, and face
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre="Under 50k Monthly Listeners"
-            text="Sanshi"
+            subgenre="Doom Metal"
+            text="Blood Eagle"
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
@@ -102,16 +109,16 @@ So go check out this up-and-coming group screaming out of the Bay Area, and face
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="vk-fGQ0qqd0"
-            videotitle="RIPPED TO SHREDS - Force Fed (Official Audio)"
-            choice="Force Fed"
+            youtubeId="sTP2qg65_S4"
+            videotitle="Crown of Talons - Conan (live @ Eistnaflug 2015)"
+            choice="Crown of Talons"
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="nT8N1gvrhtY"
-            videotitle="RIPPED TO SHREDS - Force Fed (Drum Playthrough)"
-            choice="Force Fed"
+            youtubeId="GRPvh6-VATw"
+            videotitle="Conan, Crown Of Talons @ Bloodstock 2015"
+            choice="Crown of Talons"
             name="Connor"
           />
         </section>
@@ -120,7 +127,7 @@ So go check out this up-and-coming group screaming out of the Bay Area, and face
 
         <section id="spotify">
           <a
-            href="https://open.spotify.com/album/3yH6gKLL06D59p80yjmhq1"
+            href="https://open.spotify.com/album/7dwCtNbvDjY4gSeRRrQls8"
             target="_blank"
             rel="noopener noreferrer"
           >

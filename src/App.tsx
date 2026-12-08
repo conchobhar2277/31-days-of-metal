@@ -10,6 +10,7 @@ import Death from "./Days/Death";
 import Skourge from "./Days/Skourge";
 import Priest from "./Days/Priest";
 import Sepultura from "./Days/Sepultura";
+import RIS from "./Days/RIS";
 
 
 
@@ -29,6 +30,7 @@ function App() {
         <Route path="/skourge" element={<Skourge />} />
         <Route path="/priest" element={<Priest />} />
         <Route path="/sepultura" element={<Sepultura />} />
+        <Route path="/ris" element={<RIS />} />
       </Routes>
     </>
   );
