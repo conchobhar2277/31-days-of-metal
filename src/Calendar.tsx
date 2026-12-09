@@ -13,6 +13,7 @@ import Roots from "./assets/Album-Covers/Roots.jpg";
 import Sanshi from "./assets/Album-Covers/Sanshi.avif";
 import BE from "./assets/Album-Covers/BE.jpg";
 import mark from "./assets/markW.png";
+import inf from "./assets/Album-Covers/TTD.jpg";
 
 function Calendar() {
     const navigate = useNavigate();
@@ -44,8 +45,8 @@ function Calendar() {
                     <CalenderEntry title="12/05/31" img={SC} onClick={() => navigate("/priest")} />
                     <CalenderEntry title="12/06/31" img={Roots} onClick={() => navigate("/sepultura")} />
                     <CalenderEntry title="12/07/31" img={Sanshi} onClick={() => navigate("/ris")} />
-                    <CalenderEntry title="12/08/31" img={BE} onClick={() => navigate("/")} />
-                    <CalenderEntry title="12/09/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/08/31" img={BE} onClick={() => navigate("/conan")} />
+                    <CalenderEntry title="12/09/31" img={inf} onClick={() => navigate("/")} />
                     <CalenderEntry title="12/10/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/11/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/12/31" img={mark} onClick={() => navigate("")} />
