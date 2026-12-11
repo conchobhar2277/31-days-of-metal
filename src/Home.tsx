@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import ronnieimg from "./assets/ronnie.png"; //Funny
-import albumcover from "./assets/Album-Covers/TTD.jpg";
-import logo from "./assets/logos/infester.png";
+import albumcover from "./assets/Album-Covers/Set.avif";
+import logo from "./assets/logos/BT.png";
 import Card from "./Card";
 import VideoCard from "./VideoCard";
 import "./Home.css";
@@ -14,23 +14,23 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const benBlog = `In an effort to include fans of the genre into the making of this blog, we recruited our good friend and resident metal-head Jackson Downs to make today's pick, and wow did he deliver.
+  const benBlog = `What is Swamp Metal? Well, our neighbors over in the deep south were running punk bands up and down the streets of Savannah, Georgia when they decided to coin the term. It is generally used as a reference to their region, rather than the style. That being said, most of what we are hearing from these bands comes from sludge metal stuffed with punk influence. Culturally this did something very special. It provided this genre to a whole group of people who were overshadowed/underrepresented in this space, and along came Black Tusk
 
-It is 1994 in Seattle, Washington, and if you know anything about the history of rock, then you know that we are at the height of the grunge movement, and the last death of rock and roll (with the suicide of Nirvana frontman Kurt Cobain). But while the grunge aesthetic might’ve been flooding across the world, something much darker was happening in this metal boomtown. Jason Oliver, Dario Derna, and Todd Stevenson, who were all 15-16 around then, formed the band Infester and recorded the now cult classic To the Depths, In Degradation. 
+2011’s Set the Dial became the apocalyptic powerhouse of this band, produced by the so-called “Godfather of Grunge” Jack Endino. I say apocalyptic because every song is about the end of the world, fitting considering all the talk about the supposed Mayan end times that were marked for 2012. In another representation of their individual ties to the south, all these members worked blue collar jobs in Savannah, while still touring heavily for around 5 years prior to this album. This workingman element has led to one of the most dedicated fan bases in metal, supporting a very successful career in the current day.
 
-The most infamous part about this album is its vocals, which are likely the most unintelligible of this month's collection. To many this may just seem like distorted muppet speech, but there are real lyrics behind these songs. What I think this does is highlight the great instrumentation that this album has to offer, which includes speedy drums, strong basslines, and effective use of stop-time in the riffs. The album is full of surprises too, such as in my favorite track, “A Higher Art of Immunitable Beauty” where glass harp can be heard piercing through the low sound of this band. Vocal switchups kept me on my toes, not letting the seemingly muddy tone bore me. 
-
-The part I want to emphasize most for those listening, is that you do not have to be a seasoned death metal, or noise metal fan to enjoy this album. I recommend approaching it from a different, more imaginative angle, picturing this album as work of another reality, or fantasy. Rather than this being human, I imagined it as some sort of zombie/demon death choir, and painted a picture in my head that this is a creation not initially meant for human ears. To compare, the microtonal rock band Angine de Potrine is taking the world by storm right now. When I listen to their records, I put myself into the story that they are trying to create, that these are two aliens from some far off planet, here to gift us with their unconventional but catchy instrumentals. The same principle can be applied to Infester. With that in mind, I firmly enjoyed the album and highly recommend, if you are not familiar with this style, to go check it out for yourself, because I think you can have a lot of fun listening to it.
+The most obvious divergence here from the metal norm is in the drumming. Fast, tempo driven punk percussion to feed vocals that, rather than gurgle, frontman Andrew Fidler shouts in another ode to the punk style. I personally found this album to be a refreshing palette cleanser in the middle of this heavy month. An appropriate pick to pay homage to our last blog, “31 Days of Punk.”
 `;
 
-  const connorBlog = `What the hell am I listening to dude.
-I’m sorry.
-That is an overreaction, but not entirely dishonest to my initial thoughts.
-Today we are covering a choice of our metal loving friend Jackson Downs, which for its 54 minute run time, provided me with an interesting look into a vocal style I otherwise would have skipped entirely.
-Infester is a teenage group out of Seattle that, to put it bluntly (and to copy the words of about every article I could find on these guys), both their lyrics and their instrumentals are FILTHY. That is, if you can understand the lyrics. Whether you want to classify them as raw black metal or a hybrid with Death metal, that's all fine and dandy, but I truly have never spent the time to delve into a band with such inarguably difficult to depict vocals. Low (very low) growls, snarls, and roars are what make up the album, and from my research, their songwriting follows suit. I mean these guys are dark to their core, with songs about graphic violence, gore, bodily decay, it’s no wonder they try to match that same energy with their gruesome sound. I am not going to delve too much into their song writing capabilities, because frankly I can not understand them, however, judging by the gritty instrumentals, using heavy distortion and transition work commonly found in death/black metal, I can safely assume they achieved the atmosphere they strived to craft. 
-Is it something I would personally choose to listen to on my own?
-No, probably not.
-But at the end of the day that is the fun part of subjective topics, and the fact there is a community that truly does love this vocal style and admire the skill behind sustaining it is what helps to make new and better art. In the same light, a group of 15-17 year olds writing and recording, drawing pentagrams on their drum heads and stenciling guitars with their names, is the shared prologue of many great metal artists, and one can’t help but appreciate that.
+  const connorBlog = `Bubble-Grunge, Seapunk, Fidget house. 
+What do these words mean? 
+No clue.
+We as a society seem to find pleasure in placing our media into as many boxes as we can make up, and whether you dig that or not is fine but one can’t help but find it a little amusing.
+So Swamp Metal…
+An unofficial classification, but one commonly used among metal heads to describe groups formed in the deep south region of America, and most often collides directly with Sludge Metal in regards to sound (slowed doom-esq vibes, fast transitions paired with “sludgy” guitar parts) which we will cover on a later date. I encourage you to look into the handful of groups that come up upon searching “Swamp Metal” (including sludge favorite, Acid Bath), but for today we have chosen a group out of Savannah, Georgia: Black Tusk.
+Formed in the mid 2000s, these guys are who many consider “the founders of Swamp Metal”, blending heavy sounds with an onslaught of high octane vocals attacking from every direction. This, of course, is paired with slow, sludgy riffs, but what’s fascinating is in my brief time listening to this 3-piece army and a few other artists that have been deemed “Swamp Metal”, the sub-genre’s most defining characteristic is the introduction of punk qualities into heavy metal. Now this is not the first time groups have blended the genres to innovate on their respective styles and sounds (Something we see with Suicidal Tendencies and Black Flag), but it is absolutley what makes this genre distinct in respect to its common sludge comparisons. Black Tusk takes this one step further by having every member encapsulate you with vocal shrapnel. That is just my ridiculous way of saying that every member of the band sings, and each with their own signature style that allows refreshing changes in the musical direction of each track. This of course is exemplified in their 10 track, 2011 release:
+Set the Dial
+There is nothing ultra-special about this album. It checks all the boxes in regard to that heavy metal sound, and for how impressive a 3 piece band across any genre is, I don’t intend to focus on that. So why choose this album? Well in 2014, the founding bassist and vocalist, Jonathan Athon, passed away due to a motorcycle crash. In the aftermath of his passing, the band took a brief hiatus before their 2016 return, but in that time had a major shift in sound. This wasn’t necessarily bad and they stay true to a lot of those hardcore and sludge elements they exhibited in previous records, but many in the community are quick to point out the certain punch the band had before, not just in their energy, but in their incredible production. The band continued and channeled their grief into a more raw and hardcore musical direction, but still keeping their wild energy on stage and in the studio. So while Set the Dial might not be doing anything out of ordinary in respect to Black Tusk’s discography, it certainly holds weight as the final album to showcase Athon’s fat, crawling, heavy bass that shook countless heads, which in my opinion, is ultra-special.
+I will say above everything, this short dive into Swamp Metal has piqued my interest not just with Black Tusk, but with other groups such as EyeHateGod and Acid Witch. This “punk” energy that just exploded in my ears is right up my alley, and screams with innovation that was just incredibly refreshing (especially given the genres overlap so much). Again, was I wowed by it in comparison to heavy hitters like Roots? No, but also why compare at all? This album is great in its own right, and by all means introduced me to a new sub-genre I can already tell will frequent apple music search history, as well as a killer new band to explore.
 `;
 
   return (
@@ -79,8 +79,8 @@ But at the end of the day that is the fun part of subjective topics, and the fac
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre="Jackson's Choice"
-            text="To the Depths, In Degradation"
+            subgenre="Swamp Metal"
+            text="Set the Dial"
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
@@ -108,16 +108,16 @@ But at the end of the day that is the fun part of subjective topics, and the fac
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="BS2Pb1ynnA4"
+            youtubeId="triLLSTXd8w"
             videotitle="None Available :("
-            choice="A Higher Art of Immutable Beauty"
+            choice="Carved In Stone"
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="BS2Pb1ynnA4"
-            videotitle="None Available :("
-            choice="A Higher Art of Immutable Beauty"
+            youtubeId="wzx-nsq6Fzk"
+            videotitle="Black Tusk - Brewing the Storm / Bring Me Darkness | Roadburn 2012"
+            choice="Bring Me Darkness"
             name="Connor"
           />
         </section>
@@ -126,7 +126,7 @@ But at the end of the day that is the fun part of subjective topics, and the fac
 
         <section id="spotify">
           <a
-            href="https://open.spotify.com/album/3WWH7Il1EkJTNO9ar0wtxg"
+            href="https://open.spotify.com/album/1kzurlzEJpDwdaCJF1qFAc"
             target="_blank"
             rel="noopener noreferrer"
           >
