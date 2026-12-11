@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import ronnieimg from "./assets/ronnie.png"; //Funny
-import albumcover from "./assets/Album-Covers/Set.avif";
-import logo from "./assets/logos/BT.png";
+import albumcover from "./assets/Album-Covers/WOJ.jpg";
+import logo from "./assets/logos/hell.png";
 import Card from "./Card";
 import VideoCard from "./VideoCard";
 import "./Home.css";
@@ -14,23 +14,22 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const benBlog = `What is Swamp Metal? Well, our neighbors over in the deep south were running punk bands up and down the streets of Savannah, Georgia when they decided to coin the term. It is generally used as a reference to their region, rather than the style. That being said, most of what we are hearing from these bands comes from sludge metal stuffed with punk influence. Culturally this did something very special. It provided this genre to a whole group of people who were overshadowed/underrepresented in this space, and along came Black Tusk
+  const benBlog = `The first thing that enters your ears upon pressing play on Helloween’s debut Walls of Jericho, before the power riffs and Maiden-like vocals, is a tv spot intro for the movie “Halloween III: Season of the Witch” which is cut with static and Billy Joel’s “Tell Her About It” which caught me completely off guard. Fittingly, this album was surprisingly in touch with its time, not totally attempting to diverge into fantasy like many of its brother groups. I will touch more on this in just a moment, but first, the band.
 
-2011’s Set the Dial became the apocalyptic powerhouse of this band, produced by the so-called “Godfather of Grunge” Jack Endino. I say apocalyptic because every song is about the end of the world, fitting considering all the talk about the supposed Mayan end times that were marked for 2012. In another representation of their individual ties to the south, all these members worked blue collar jobs in Savannah, while still touring heavily for around 5 years prior to this album. This workingman element has led to one of the most dedicated fan bases in metal, supporting a very successful career in the current day.
+Kai Hansen (vocals and guitar), Michael Weikath (guitar), Markus Grosskopf (bass), and Ingo Schwichtenberg (drums) formed this group in Hamburg, Germany back in 1984. Hansen found producing these fast instrumentals while singing was too rigorous a task, so after this album (The only one with Hansen on vocals till their 2021 self-titled album) they recruited Michael Kiske to sing for the band. 
 
-The most obvious divergence here from the metal norm is in the drumming. Fast, tempo driven punk percussion to feed vocals that, rather than gurgle, frontman Andrew Fidler shouts in another ode to the punk style. I personally found this album to be a refreshing palette cleanser in the middle of this heavy month. An appropriate pick to pay homage to our last blog, “31 Days of Punk.”
+Today we are covering speed metal, which as the name implies, leans into the fast lane. It is of course easy to imagine what speed instrumentals sound like, but how do you cover that in your voice, to match this flow that the rest of the band has created? Hansen did so by exaggerating that rhythm of his vibrato, working his voice as something more tactile than the everyday pop singer of the time. This band would only be considered “speed metal” for this album, until eventually graduating into the newly formed subgenre, power metal, of which they were trailblazers in. The distinction is in those symphonic, neoclassical elements woven into the music. There is larger orchestration to this music, and with that comes theatrics usually. The “Power” is in the perceived size and weight of this band. Walls of Jericho gives us a retrospective, stripped down view of this band, that to me gives this music a much sharper edge. 
 `;
 
-  const connorBlog = `Bubble-Grunge, Seapunk, Fidget house. 
-What do these words mean? 
-No clue.
-We as a society seem to find pleasure in placing our media into as many boxes as we can make up, and whether you dig that or not is fine but one can’t help but find it a little amusing.
-So Swamp Metal…
-An unofficial classification, but one commonly used among metal heads to describe groups formed in the deep south region of America, and most often collides directly with Sludge Metal in regards to sound (slowed doom-esq vibes, fast transitions paired with “sludgy” guitar parts) which we will cover on a later date. I encourage you to look into the handful of groups that come up upon searching “Swamp Metal” (including sludge favorite, Acid Bath), but for today we have chosen a group out of Savannah, Georgia: Black Tusk.
-Formed in the mid 2000s, these guys are who many consider “the founders of Swamp Metal”, blending heavy sounds with an onslaught of high octane vocals attacking from every direction. This, of course, is paired with slow, sludgy riffs, but what’s fascinating is in my brief time listening to this 3-piece army and a few other artists that have been deemed “Swamp Metal”, the sub-genre’s most defining characteristic is the introduction of punk qualities into heavy metal. Now this is not the first time groups have blended the genres to innovate on their respective styles and sounds (Something we see with Suicidal Tendencies and Black Flag), but it is absolutley what makes this genre distinct in respect to its common sludge comparisons. Black Tusk takes this one step further by having every member encapsulate you with vocal shrapnel. That is just my ridiculous way of saying that every member of the band sings, and each with their own signature style that allows refreshing changes in the musical direction of each track. This of course is exemplified in their 10 track, 2011 release:
-Set the Dial
-There is nothing ultra-special about this album. It checks all the boxes in regard to that heavy metal sound, and for how impressive a 3 piece band across any genre is, I don’t intend to focus on that. So why choose this album? Well in 2014, the founding bassist and vocalist, Jonathan Athon, passed away due to a motorcycle crash. In the aftermath of his passing, the band took a brief hiatus before their 2016 return, but in that time had a major shift in sound. This wasn’t necessarily bad and they stay true to a lot of those hardcore and sludge elements they exhibited in previous records, but many in the community are quick to point out the certain punch the band had before, not just in their energy, but in their incredible production. The band continued and channeled their grief into a more raw and hardcore musical direction, but still keeping their wild energy on stage and in the studio. So while Set the Dial might not be doing anything out of ordinary in respect to Black Tusk’s discography, it certainly holds weight as the final album to showcase Athon’s fat, crawling, heavy bass that shook countless heads, which in my opinion, is ultra-special.
-I will say above everything, this short dive into Swamp Metal has piqued my interest not just with Black Tusk, but with other groups such as EyeHateGod and Acid Witch. This “punk” energy that just exploded in my ears is right up my alley, and screams with innovation that was just incredibly refreshing (especially given the genres overlap so much). Again, was I wowed by it in comparison to heavy hitters like Roots? No, but also why compare at all? This album is great in its own right, and by all means introduced me to a new sub-genre I can already tell will frequent apple music search history, as well as a killer new band to explore.
+  const connorBlog = `My god I love Iron Maiden so much!
+Wait sorry I meant those first few Metallica records actually…
+Wait my bad y’all, I actually meant Dragonforce…
+Hold on, what am I talking about? Why am I even bringing these guys up?
+Speed Metal. Popularized in the late 70s/early 80s, it transformed heavy metal by pairing the aggressive speed of thrash with melodic guitar ballads and opera-esq vocal melodies. It has since been wielded by several popular groups, such as Dragonforce, Motorhead, and Venom to further innovate on the sound, making it very distinct in the realm of metal sub-genres. Above all else, it is a genre built up by consistency in its ever-so righteous sound, that of which is very much shown in Helloween’s debut record:
+Walls of Jericho
+It’s one thing to play heavy metal fast. You just pick up a few guitars and turn the distortion down while hacking away at two notes until it just works out right? Well I can only assume so as I have no experience whatsoever in forming a group capable of such profuse awesomeness. Screaming out of Hamburg, Germany at both the beginnings and what many would call the peak of power/speed metal, comes Helloween with all their tricks. For how dated this group might be, they show (funny enough) no signs of slowing down. To date they have released 17 studio albums and continue to beef up and change their lineup so they may bless the globe with their cheesy titled songs and crazy features (“Flight of the Valkyries" is featured in Gorgar). On top of their stacked resume spanning over 40 years, their debut, Walls of Jericho, (among being a speed metal icon) is often cited as the first true power metal record, with its generous use of clean vocals and over the top energy. To support this incredible claim, they pack the album with 14 rippers meant to demolish the speakers in your $400 headphones. While they continue to spit out lyrics covering Satan, the underworld, and of course some good ol’ dark fantasy, these guys shine in their vocal prowess. Kai Hansen being the banshee on the other side of the microphone, takes the already popular high pitched sound that many-a proto-metal group likes to abuse, and truly brings it to a new limit, setting a bar for all the other power/speed metal groups to come afterwards. They might be old, but nothing is gonna slow these cats down.
+When Benjamin had suggested covering these guys, I honestly thought he was kidding. I thought the band name was ridiculous and frankly was convinced they were ripping off Iron Maiden in respect to their musical direction. While I haven't been convinced otherwise on the name, I was simply ignorant to the incredible energy displayed by these German rock stars. The album, while yes, absolutely uses the same building blocks we see with Rainbow, Maiden, Dio, and other power/opera/speed metal groups, blew me away by sheer operatic power. I mean they were mixing in bass solos and guitar melodies of such incredible intensity and beautiful consistency that my ears might as well have started dancing. That, paired with the raw energy pulsating throughout the album brought me to a new level of appreciation for power/speed metal, and I could instantly tell that these guys were probably just as crazy live as they were in the studio, because how could you contain that kind of vitality to a recording booth. 
+All in all, I thoroughly enjoyed the record, and I will continue to scream “Heavy Metal, Heavy Metal” until I am lucky enough to experience Helloween live.
 `;
 
   return (
@@ -79,8 +78,8 @@ I will say above everything, this short dive into Swamp Metal has piqued my inte
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre="Swamp Metal"
-            text="Set the Dial"
+            subgenre="Speed Metal"
+            text="Walls of Jericho"
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
@@ -108,16 +107,16 @@ I will say above everything, this short dive into Swamp Metal has piqued my inte
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="triLLSTXd8w"
-            videotitle="None Available :("
-            choice="Carved In Stone"
+            youtubeId="Bvlu1uVgUMo"
+            videotitle="Helloween - Heavy Metal (Is the Law)"
+            choice="Heavy Metal (Is the Law)"
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="wzx-nsq6Fzk"
-            videotitle="Black Tusk - Brewing the Storm / Bring Me Darkness | Roadburn 2012"
-            choice="Bring Me Darkness"
+            youtubeId="-66kpPJWiVc"
+            videotitle="Helloween - Walls of Jericho, Metal Invaders, Ride the Sky | Live at Budokan 2023"
+            choice="Walls of Jericho/Ride the Sky"
             name="Connor"
           />
         </section>
@@ -126,7 +125,7 @@ I will say above everything, this short dive into Swamp Metal has piqued my inte
 
         <section id="spotify">
           <a
-            href="https://open.spotify.com/album/1kzurlzEJpDwdaCJF1qFAc"
+            href="https://open.spotify.com/album/1tBDMU6WGJTMkKk2w2jgdR"
             target="_blank"
             rel="noopener noreferrer"
           >

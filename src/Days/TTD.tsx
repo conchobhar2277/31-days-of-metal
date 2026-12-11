@@ -40,6 +40,9 @@ But at the end of the day that is the fun part of subjective topics, and the fac
       <div id="background">
         <header id="page-header">
           <div>
+            <button id="back-button" className="header-btn" onClick={() => navigate("/")}>
+                    Back to Today
+            </button>
             <button
               id="thoughts-button"
               className="header-btn"

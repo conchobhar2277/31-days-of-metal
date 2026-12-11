@@ -13,6 +13,7 @@ import Priest from "./Days/Priest";
 import Sepultura from "./Days/Sepultura";
 import RIS from "./Days/RIS";
 import TTD from "./Days/TTD";
+import BT from "./Days/BT";
 
 
 
@@ -35,6 +36,7 @@ function App() {
         <Route path="/ris" element={<RIS />} />
         <Route path="/conan" element={<Conan />} />
         <Route path="/TTD" element={<TTD />} />
+        <Route path="/bt" element={<BT />} />
       </Routes>
     </>
   );
