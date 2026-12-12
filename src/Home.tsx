@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import ronnieimg from "./assets/ronnie.png"; //Funny
-import albumcover from "./assets/Album-Covers/WOJ.jpg";
-import logo from "./assets/logos/hell.png";
+import albumcover from "./assets/Album-Covers/LAD.jpg";
+import logo from "./assets/logos/IM.png";
 import Card from "./Card";
 import VideoCard from "./VideoCard";
 import "./Home.css";
@@ -14,22 +14,24 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const benBlog = `The first thing that enters your ears upon pressing play on Helloween’s debut Walls of Jericho, before the power riffs and Maiden-like vocals, is a tv spot intro for the movie “Halloween III: Season of the Witch” which is cut with static and Billy Joel’s “Tell Her About It” which caught me completely off guard. Fittingly, this album was surprisingly in touch with its time, not totally attempting to diverge into fantasy like many of its brother groups. I will touch more on this in just a moment, but first, the band.
+  const benBlog = `“We shall go on to the end. We shall fight in France. We shall fight over the seas and oceans. We shall fight with growing confidence and growing strength in the air. We shall defend our island whatever the cost may be. We shall fight on beaches, we shall fight on the landing grounds. We shall fight in the fields and in the streets. We shall fight on the hills. We shall never surrender” - Winston Churchill
 
-Kai Hansen (vocals and guitar), Michael Weikath (guitar), Markus Grosskopf (bass), and Ingo Schwichtenberg (drums) formed this group in Hamburg, Germany back in 1984. Hansen found producing these fast instrumentals while singing was too rigorous a task, so after this album (The only one with Hansen on vocals till their 2021 self-titled album) they recruited Michael Kiske to sing for the band. 
+What you just read is the intro to Live After Death, Iron Maiden’s esteemed live album. This quote is shortly followed by the song “Aces High” which appropriately is about the Battle of Britain. Maiden had this recorded at the tail end of their “World Slavery Tour,” a reportedly exhausting run through 1984-85. Three of the four sides come from their show at Long Beach Arena, with the fourth done at London’s Hammersmith Odeon shortly before. This album, which featured a concert film alongside it, has no overdubs or strong polishes, meaning that all this exhaustion and band turmoil is right in the listener's ear. Regardless, it doesn’t stop this record from being larger than life. 
 
-Today we are covering speed metal, which as the name implies, leans into the fast lane. It is of course easy to imagine what speed instrumentals sound like, but how do you cover that in your voice, to match this flow that the rest of the band has created? Hansen did so by exaggerating that rhythm of his vibrato, working his voice as something more tactile than the everyday pop singer of the time. This band would only be considered “speed metal” for this album, until eventually graduating into the newly formed subgenre, power metal, of which they were trailblazers in. The distinction is in those symphonic, neoclassical elements woven into the music. There is larger orchestration to this music, and with that comes theatrics usually. The “Power” is in the perceived size and weight of this band. Walls of Jericho gives us a retrospective, stripped down view of this band, that to me gives this music a much sharper edge. 
+Connor and I got to see Iron Maiden play earlier this year at the Alamodome in San Antonio, Texas, to which there really is no comparison. They are a hard live band to beat. Every aspect of their show is so refined and outrageous, from stage theatrics to vocals to setlist they make sure the crowd is never turned away from them. And the fans of course give it right back to them, creating this sort of countercultural meccha that follows them wherever they play. That being said, to make this record/film was one of the greatest gifts metal gave to the world. 
+
+Sidebar: One of the unsung challenges in the making of a great live record is the title, to which there are so many contenders. Thin Lizzy’s Live and Dangerous, J. Geil’s Blow Your Face Out, etc. But Live After Death, that may top them all. I cannot completely explain it, but everything about that title is so perfect to me, and so emphatically Maiden. Songs include classics from their discography like “Run To The Hills” and “Hallowed Be Thy Name” but also feature their drawn out, folkloric material such as my favorite, “The Rime of the Ancient Mariner” (Fun fact: I wrote a paper on this song for a college english course once). The ginormous attitude and power of this band is well shown through their recorded material, that is expected, but it unfortunately falls into the disconnected fantasy of the worlds/stories that they are trying to build. Live After Death is very real, and it brings Maiden right to your face, so go listen, and get your bones shaken.
 `;
 
-  const connorBlog = `My god I love Iron Maiden so much!
-Wait sorry I meant those first few Metallica records actually…
-Wait my bad y’all, I actually meant Dragonforce…
-Hold on, what am I talking about? Why am I even bringing these guys up?
-Speed Metal. Popularized in the late 70s/early 80s, it transformed heavy metal by pairing the aggressive speed of thrash with melodic guitar ballads and opera-esq vocal melodies. It has since been wielded by several popular groups, such as Dragonforce, Motorhead, and Venom to further innovate on the sound, making it very distinct in the realm of metal sub-genres. Above all else, it is a genre built up by consistency in its ever-so righteous sound, that of which is very much shown in Helloween’s debut record:
-Walls of Jericho
-It’s one thing to play heavy metal fast. You just pick up a few guitars and turn the distortion down while hacking away at two notes until it just works out right? Well I can only assume so as I have no experience whatsoever in forming a group capable of such profuse awesomeness. Screaming out of Hamburg, Germany at both the beginnings and what many would call the peak of power/speed metal, comes Helloween with all their tricks. For how dated this group might be, they show (funny enough) no signs of slowing down. To date they have released 17 studio albums and continue to beef up and change their lineup so they may bless the globe with their cheesy titled songs and crazy features (“Flight of the Valkyries" is featured in Gorgar). On top of their stacked resume spanning over 40 years, their debut, Walls of Jericho, (among being a speed metal icon) is often cited as the first true power metal record, with its generous use of clean vocals and over the top energy. To support this incredible claim, they pack the album with 14 rippers meant to demolish the speakers in your $400 headphones. While they continue to spit out lyrics covering Satan, the underworld, and of course some good ol’ dark fantasy, these guys shine in their vocal prowess. Kai Hansen being the banshee on the other side of the microphone, takes the already popular high pitched sound that many-a proto-metal group likes to abuse, and truly brings it to a new limit, setting a bar for all the other power/speed metal groups to come afterwards. They might be old, but nothing is gonna slow these cats down.
-When Benjamin had suggested covering these guys, I honestly thought he was kidding. I thought the band name was ridiculous and frankly was convinced they were ripping off Iron Maiden in respect to their musical direction. While I haven't been convinced otherwise on the name, I was simply ignorant to the incredible energy displayed by these German rock stars. The album, while yes, absolutely uses the same building blocks we see with Rainbow, Maiden, Dio, and other power/opera/speed metal groups, blew me away by sheer operatic power. I mean they were mixing in bass solos and guitar melodies of such incredible intensity and beautiful consistency that my ears might as well have started dancing. That, paired with the raw energy pulsating throughout the album brought me to a new level of appreciation for power/speed metal, and I could instantly tell that these guys were probably just as crazy live as they were in the studio, because how could you contain that kind of vitality to a recording booth. 
-All in all, I thoroughly enjoyed the record, and I will continue to scream “Heavy Metal, Heavy Metal” until I am lucky enough to experience Helloween live.
+  const connorBlog = `Iron Maiden.
+In no (after) world could we ever do 31 days of Metal and not include the metal gods from East London. These guys need little introduction. Known for their extravagant productions supported by their maximum octane sound, they have been non-stop since the mid 70s, forging an army of followers to both condemn and praise their iconic mascot, “Eddie”. 
+The original lineup consisted of 5 members including Paul Day as the lead vocals, Steve Harris on bass guitar, Dave Sullivan and Terry Rance on electric, and Ron Matthews on the drums. Now for a Maiden fan, I did not know there was an age in which the legend, Bruce Dickinson was not fronting the group, but as the decade changed, Bruce was brought along to rip Iron Maiden into the new age of stage performance. This is where Maiden truly got their edge, with Bruce having the innate power to grip an audience by their tongues and craft atmospheres so incredible the name “Iron Maiden” would spread like wildfire. Not to mention from ‘81 to ‘84, they would release 4 albums (like truly amazing metal albums), quickly beefing up their setlists with songs of holy wars, of rituals, of historical fiction, and of course, dark fantasy. To bestow this uncontainable energy upon the world, Iron Maiden went on their “World Slavery Tour”, releasing a live recording of their Long Beach, California performance titled:
+Live After Death
+Maiden was at the peak of their Powerslave era, spewing out sets formed by the screamers of their debut, “The Number of the Beast”, “Killers”, “Piece of Mind”, and my personal favorite Maiden album, “Powerslave”. Not only do they hypnotize the people of Long Beach with their electric renditions of “Aces High” and fan favorite “The Trooper”, but over the course of two shows and four nights (with some of the recording being done in London) they are able to encapsulate this insane energy they are known to have on stage into a short 2 hours. The album was produced by Martin Birch, who captures the flailing sounds of drums and guitars, framing them around Dickinson’s booming voice in order to prevent a loud clump of sprawling noise and sequencing the recordings together to feel like a single show. However, the jewel in the crown is really the stage production. The stage was outfitted with a dark, Egyptian themed array of items lit by fire and spotlights, with a larger than life mummified Eddie piercing out the middle of their setup. A standalone VHS tape would be released shortly after the album, giving fans footage of the Long Beach shows to fully encapsulate themselves in a night of true Maiden awesomeness. The album gave those ignorant to Iron Maiden’s early, yet triumphant reign over metal heads across the globe, a true taste of what a Maiden gig was like, marking it as what many online would say is not only their best live album, but one of the greatest metal live recordings of all time.
+I sit here writing this, contemplating what words I could use that would even come close to accurately describing what experiencing an Iron Maiden show is like. All the while I stare at the “Aces High” Eddie poster hanging from my wall. 
+I mean growing up Maiden would come through our local venue every couple of years, but we continued to pass them up as we just weren’t all that into metal. But as time progressed, through friends, their fathers, and my own curiosity, I quickly understood the reason these crazy people continue to worship this institution of metal. Lucky enough, Benjamin and I finally got to have our Maiden experience earlier this Fall, and I can absolutely vouch there is truly nothing like it. I have never been to a show with such care behind their own performance especially at an older age, but also with making sure everyone in this 60,000 seat Alamodome was fully encapsulated in the constantly changing atmospheres that made up their over the top theatrical performance. It is nothing short of a modern spectacle that I believe everyone should be required to experience at least once. 
+All that being said, this album impressed me. I’m a sucker for live albums, and that really is in regard to hearing the passion behind an artist as it can sometimes be hard to convey that through the studio. Maiden is no exception to this, as it is undeniable that Bruce sounds like this is his last show he’s ever gonna play, giving it all to the fans through the pulsing energy of the overhead speakers. Even better, you can hear them mess up, which for anyone should be less of a knock on the artist and more of a commendation for playing live, showing off their real talent as artists instead of hiding behind a backtrack. 
+To keep it short, if you have never experienced Maiden, take this as your sign to do so as soon as possible. If you’re still skeptical about them, go check out Live After Death and bathe in the beautiful theater that has entranced millions around the world.
 `;
 
   return (
@@ -78,8 +80,8 @@ All in all, I thoroughly enjoyed the record, and I will continue to scream “He
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre="Speed Metal"
-            text="Walls of Jericho"
+            subgenre="Live Metal"
+            text="Live After Death"
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
@@ -107,16 +109,16 @@ All in all, I thoroughly enjoyed the record, and I will continue to scream “He
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="Bvlu1uVgUMo"
-            videotitle="Helloween - Heavy Metal (Is the Law)"
-            choice="Heavy Metal (Is the Law)"
+            youtubeId="Qb30ZMeNh8I"
+            videotitle="Iron Maiden - Rime Of The Ancient Mariner (Live After Death 1985)"
+            choice="Rime of the Ancient Mariner"
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="-66kpPJWiVc"
-            videotitle="Helloween - Walls of Jericho, Metal Invaders, Ride the Sky | Live at Budokan 2023"
-            choice="Walls of Jericho/Ride the Sky"
+            youtubeId="Ia025YXjads"
+            videotitle="Iron Maiden - Revelations (Live After Death 1985)"
+            choice="Revelations"
             name="Connor"
           />
         </section>
@@ -125,7 +127,7 @@ All in all, I thoroughly enjoyed the record, and I will continue to scream “He
 
         <section id="spotify">
           <a
-            href="https://open.spotify.com/album/1tBDMU6WGJTMkKk2w2jgdR"
+            href="https://open.spotify.com/album/23PV9dzFNecrQuJwb23w9p"
             target="_blank"
             rel="noopener noreferrer"
           >

@@ -1,5 +1,6 @@
 
 import About from "./About";
+import Hell from "./Days/Hell";
 import Conan from "./Days/Conan";
 import { Routes, Route } from "react-router-dom";
 import Home from "./Home";
@@ -37,6 +38,7 @@ function App() {
         <Route path="/conan" element={<Conan />} />
         <Route path="/TTD" element={<TTD />} />
         <Route path="/bt" element={<BT />} />
+        <Route path="/hell" element={<Hell />} />
       </Routes>
     </>
   );
