@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import ronnieimg from "./assets/ronnie.png"; //Funny
-import albumcover from "./assets/Album-Covers/LAD.jpg";
-import logo from "./assets/logos/IM.png";
+import albumcover from "./assets/Album-Covers/AC.jpg";
+import logo from "./assets/logos/WZ.png";
 import Card from "./Card";
 import VideoCard from "./VideoCard";
 import "./Home.css";
@@ -14,24 +14,18 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const benBlog = `“We shall go on to the end. We shall fight in France. We shall fight over the seas and oceans. We shall fight with growing confidence and growing strength in the air. We shall defend our island whatever the cost may be. We shall fight on beaches, we shall fight on the landing grounds. We shall fight in the fields and in the streets. We shall fight on the hills. We shall never surrender” - Winston Churchill
+  const benBlog = `In some late 19th century New York apartment, there was a special batch of heroin being produced, well known as “White Zombie.” Coincidentally, in the same neigborhood was a noise rock band called White Zombie, both named after the 1932 horror film starring Bela Lugosi. Not long after their inception would they pivot towards a groovier sound, developing the industrial metal lexicon. From Iggy Pop to Beavis & Butthead, the popular media of the counterculture pushed these guys heavily, making Rob Zombie practically a household name. 
 
-What you just read is the intro to Live After Death, Iron Maiden’s esteemed live album. This quote is shortly followed by the song “Aces High” which appropriately is about the Battle of Britain. Maiden had this recorded at the tail end of their “World Slavery Tour,” a reportedly exhausting run through 1984-85. Three of the four sides come from their show at Long Beach Arena, with the fourth done at London’s Hammersmith Odeon shortly before. This album, which featured a concert film alongside it, has no overdubs or strong polishes, meaning that all this exhaustion and band turmoil is right in the listener's ear. Regardless, it doesn’t stop this record from being larger than life. 
+In 1995 the band would produce their fourth and final studio album with Astro-Creep: 2000 – Songs of Love, Destruction and Other Synthetic Delusions of the Electric Head, which went double platinum in the U.S. and won the MTV Music award for best Hard Rock/Rock video with “More Human Than Human.” Similar to previous installments, this album is packed with nods to horror/crime film and culture, including movies like The Curse of Frankenstein, Zombie, and Shaft. 
 
-Connor and I got to see Iron Maiden play earlier this year at the Alamodome in San Antonio, Texas, to which there really is no comparison. They are a hard live band to beat. Every aspect of their show is so refined and outrageous, from stage theatrics to vocals to setlist they make sure the crowd is never turned away from them. And the fans of course give it right back to them, creating this sort of countercultural meccha that follows them wherever they play. That being said, to make this record/film was one of the greatest gifts metal gave to the world. 
-
-Sidebar: One of the unsung challenges in the making of a great live record is the title, to which there are so many contenders. Thin Lizzy’s Live and Dangerous, J. Geil’s Blow Your Face Out, etc. But Live After Death, that may top them all. I cannot completely explain it, but everything about that title is so perfect to me, and so emphatically Maiden. Songs include classics from their discography like “Run To The Hills” and “Hallowed Be Thy Name” but also feature their drawn out, folkloric material such as my favorite, “The Rime of the Ancient Mariner” (Fun fact: I wrote a paper on this song for a college english course once). The ginormous attitude and power of this band is well shown through their recorded material, that is expected, but it unfortunately falls into the disconnected fantasy of the worlds/stories that they are trying to build. Live After Death is very real, and it brings Maiden right to your face, so go listen, and get your bones shaken.
+After going back and listening to some of the earlier White Zombie stuff, the juxtaposition in their sound from beginning to end became much more defined. Their push towards heavier riffs and the style of groove metal primarily came from a desire to leave the New York noise scene. Call it “selling out” but this pivot was deliberate, and intended to appeal to a much wider audience and get people moving. In hindsight, we can see how that worked out for them. I personally love what the final sound of this band became, as my introduction to Rob Zombie was through his solo work. Similar to my feelings on groove metal band Sepultura, which we covered a few days ago, there’s no other style of metal that gets your head banging like this. Rob Zombie’s vocal production also adds a unique layer to his character, who is somewhat mystical. Give it that, they are still punks at heart, so enjoy some White Zombie.
 `;
 
-  const connorBlog = `Iron Maiden.
-In no (after) world could we ever do 31 days of Metal and not include the metal gods from East London. These guys need little introduction. Known for their extravagant productions supported by their maximum octane sound, they have been non-stop since the mid 70s, forging an army of followers to both condemn and praise their iconic mascot, “Eddie”. 
-The original lineup consisted of 5 members including Paul Day as the lead vocals, Steve Harris on bass guitar, Dave Sullivan and Terry Rance on electric, and Ron Matthews on the drums. Now for a Maiden fan, I did not know there was an age in which the legend, Bruce Dickinson was not fronting the group, but as the decade changed, Bruce was brought along to rip Iron Maiden into the new age of stage performance. This is where Maiden truly got their edge, with Bruce having the innate power to grip an audience by their tongues and craft atmospheres so incredible the name “Iron Maiden” would spread like wildfire. Not to mention from ‘81 to ‘84, they would release 4 albums (like truly amazing metal albums), quickly beefing up their setlists with songs of holy wars, of rituals, of historical fiction, and of course, dark fantasy. To bestow this uncontainable energy upon the world, Iron Maiden went on their “World Slavery Tour”, releasing a live recording of their Long Beach, California performance titled:
-Live After Death
-Maiden was at the peak of their Powerslave era, spewing out sets formed by the screamers of their debut, “The Number of the Beast”, “Killers”, “Piece of Mind”, and my personal favorite Maiden album, “Powerslave”. Not only do they hypnotize the people of Long Beach with their electric renditions of “Aces High” and fan favorite “The Trooper”, but over the course of two shows and four nights (with some of the recording being done in London) they are able to encapsulate this insane energy they are known to have on stage into a short 2 hours. The album was produced by Martin Birch, who captures the flailing sounds of drums and guitars, framing them around Dickinson’s booming voice in order to prevent a loud clump of sprawling noise and sequencing the recordings together to feel like a single show. However, the jewel in the crown is really the stage production. The stage was outfitted with a dark, Egyptian themed array of items lit by fire and spotlights, with a larger than life mummified Eddie piercing out the middle of their setup. A standalone VHS tape would be released shortly after the album, giving fans footage of the Long Beach shows to fully encapsulate themselves in a night of true Maiden awesomeness. The album gave those ignorant to Iron Maiden’s early, yet triumphant reign over metal heads across the globe, a true taste of what a Maiden gig was like, marking it as what many online would say is not only their best live album, but one of the greatest metal live recordings of all time.
-I sit here writing this, contemplating what words I could use that would even come close to accurately describing what experiencing an Iron Maiden show is like. All the while I stare at the “Aces High” Eddie poster hanging from my wall. 
-I mean growing up Maiden would come through our local venue every couple of years, but we continued to pass them up as we just weren’t all that into metal. But as time progressed, through friends, their fathers, and my own curiosity, I quickly understood the reason these crazy people continue to worship this institution of metal. Lucky enough, Benjamin and I finally got to have our Maiden experience earlier this Fall, and I can absolutely vouch there is truly nothing like it. I have never been to a show with such care behind their own performance especially at an older age, but also with making sure everyone in this 60,000 seat Alamodome was fully encapsulated in the constantly changing atmospheres that made up their over the top theatrical performance. It is nothing short of a modern spectacle that I believe everyone should be required to experience at least once. 
-All that being said, this album impressed me. I’m a sucker for live albums, and that really is in regard to hearing the passion behind an artist as it can sometimes be hard to convey that through the studio. Maiden is no exception to this, as it is undeniable that Bruce sounds like this is his last show he’s ever gonna play, giving it all to the fans through the pulsing energy of the overhead speakers. Even better, you can hear them mess up, which for anyone should be less of a knock on the artist and more of a commendation for playing live, showing off their real talent as artists instead of hiding behind a backtrack. 
-To keep it short, if you have never experienced Maiden, take this as your sign to do so as soon as possible. If you’re still skeptical about them, go check out Live After Death and bathe in the beautiful theater that has entranced millions around the world.
+  const connorBlog = `For all the b-horror movie lovers, the sexually charged freaks, and those infatuated by the confusing hysteria of the Electric Head, White Zombie presents their final studio album.
+White Zombie, named after the 1932 Bela Lugosi horror flick, formed in the underbelly of New York City, with Sean Yseult on bass, Ena Kostabi on guitar, Peter Landau on drums and Rob Zombie taking the helm on vocals (although the lineup would change a few times before Astro-Creep’s release). As their members changed over time, so did their sound. Starting primarily in noise rock with a punk edge to them, they would steadily introduce heavier styles layered with electric rhythms and grooves to pair with the retro horror samples they caked onto their tracks. Instrumentally, each member would write for their respective instruments to fit the overall direction Rob was taking the song lyrically. Most of White Zombie’s writing has shown that they like to stay within the realm of sex-fueled, aggressive, horror inspired insanity that per interviews, were often a struggle to compromise on in respect to each member's individual desires for sound. This disagreement in creative direction would lead to tense interband feuds, and was one of the defining factors in the band's eventual breakup after their 1995 release:
+Astro-Creep: 2000 - Songs of Love, Destruction and Other Synthetic Delusions of the Electric Head
+Opening with the groovy tones of the Agony (Electric Head pt. 1) and quickly rips through 12 of the dirtiest, grittiest, heaviest tracks that could make bystanders lose their senses in its organized mess. On that note, this album utilizes those signature industrial music rhythms, machine noise, and electronic sound to pair with the band’s already established noise rock beginnings, creating a relatively fresh take on popular 70s genre (industrial music that is). There is a whole lot to unpack in the 50 minute span of the record, but boy is it an incredible ride for the ears. Unfortunately the group would break up due to a number of reasons, one notably being Rob and Sean ending their long term romantic relationship, making this the final White Zombie record.
+This album rules to the highest degree. I remember just flipping through my recommendations on Apple Music when “El Phantasmo and the Chicken-Run Blast-O-Rama” started pouring into my skull. “Is this fuckin Rob Zombie” I said under my breath, and from there I was absolutely hypnotized by its heavy groove and fascinating uniqueness within the realm of song construction (Mainly with its use of horror features to build transitions in the tracks). From earning an X in your head by track 3, to banging that X out by track 10, this album does nothing less than punch you in the gut, and should be experienced with the loudest set of speakers you can find. 
 `;
 
   return (
@@ -80,8 +74,8 @@ To keep it short, if you have never experienced Maiden, take this as your sign t
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre="Live Metal"
-            text="Live After Death"
+            subgenre="Industrial Metal"
+            text="Astro-Creep: 2000 - Songs of Love, Destruction and Other Synthetic Delusions of the Electric Head"
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
@@ -109,16 +103,16 @@ To keep it short, if you have never experienced Maiden, take this as your sign t
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="Qb30ZMeNh8I"
-            videotitle="Iron Maiden - Rime Of The Ancient Mariner (Live After Death 1985)"
-            choice="Rime of the Ancient Mariner"
+            youtubeId="E0E0ynyIUsg"
+            videotitle="White Zombie - More Human Than Human"
+            choice="More Human Than Human"
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="Ia025YXjads"
-            videotitle="Iron Maiden - Revelations (Live After Death 1985)"
-            choice="Revelations"
+            youtubeId="vxo_CJzOUBw"
+            videotitle="White Zombie - Blur the Technicolor"
+            choice="Blur the Technicolor"
             name="Connor"
           />
         </section>
@@ -127,7 +121,7 @@ To keep it short, if you have never experienced Maiden, take this as your sign t
 
         <section id="spotify">
           <a
-            href="https://open.spotify.com/album/23PV9dzFNecrQuJwb23w9p"
+            href="https://open.spotify.com/album/3HugnfabsMODIbxzwxS5xC"
             target="_blank"
             rel="noopener noreferrer"
           >

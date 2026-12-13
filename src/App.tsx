@@ -15,6 +15,7 @@ import Sepultura from "./Days/Sepultura";
 import RIS from "./Days/RIS";
 import TTD from "./Days/TTD";
 import BT from "./Days/BT";
+import LAD from "./Days/LAD";
 
 
 
@@ -39,6 +40,7 @@ function App() {
         <Route path="/TTD" element={<TTD />} />
         <Route path="/bt" element={<BT />} />
         <Route path="/hell" element={<Hell />} />
+        <Route path="/lad" element={<LAD />} />
       </Routes>
     </>
   );

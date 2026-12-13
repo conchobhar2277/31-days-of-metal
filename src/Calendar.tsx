@@ -17,6 +17,7 @@ import inf from "./assets/Album-Covers/TTD.jpg";
 import set from "./assets/Album-Covers/Set.avif";
 import WOJ from "./assets/Album-Covers/WOJ.jpg";
 import LAD from "./assets/Album-Covers/LAD.jpg";
+import WZ from "./assets/Album-Covers/AC.jpg";
 
 function Calendar() {
     const navigate = useNavigate();
@@ -52,8 +53,8 @@ function Calendar() {
                     <CalenderEntry title="12/09/31" img={inf} onClick={() => navigate("/TTD")} />
                     <CalenderEntry title="12/10/31" img={set} onClick={() => navigate("/bt")} />
                     <CalenderEntry title="12/11/31" img={WOJ} onClick={() => navigate("/hell")} />
-                    <CalenderEntry title="12/12/31" img={LAD} onClick={() => navigate("/")} />
-                    <CalenderEntry title="12/13/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/12/31" img={LAD} onClick={() => navigate("/lad")} />
+                    <CalenderEntry title="12/13/31" img={WZ} onClick={() => navigate("/")} />
                     <CalenderEntry title="12/14/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/15/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/16/31" img={mark} onClick={() => navigate("")} />
