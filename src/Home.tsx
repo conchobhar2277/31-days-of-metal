@@ -1,8 +1,8 @@
 import { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import ronnieimg from "./assets/ronnie.png"; //Funny
-import albumcover from "./assets/Album-Covers/AC.jpg";
-import logo from "./assets/logos/WZ.png";
+import albumcover from "./assets/Album-Covers/SV.jpg";
+import logo from "./assets/logos/kyuss.png";
 import Card from "./Card";
 import VideoCard from "./VideoCard";
 import "./Home.css";
@@ -14,18 +14,21 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const benBlog = `In some late 19th century New York apartment, there was a special batch of heroin being produced, well known as “White Zombie.” Coincidentally, in the same neigborhood was a noise rock band called White Zombie, both named after the 1932 horror film starring Bela Lugosi. Not long after their inception would they pivot towards a groovier sound, developing the industrial metal lexicon. From Iggy Pop to Beavis & Butthead, the popular media of the counterculture pushed these guys heavily, making Rob Zombie practically a household name. 
+  const benBlog = `In another effort to connect all of this back to Sabbath, we introduce Stoner Metal to our blogs lineup. Built on down-tuned riffs and fuzz pedals (thank you Tony), this psychedelic powered style had sunk its teeth deep into the metal lexicon before today's band even touched it. This being said, Kyuss would eventually revolutionize the sound.
 
-In 1995 the band would produce their fourth and final studio album with Astro-Creep: 2000 – Songs of Love, Destruction and Other Synthetic Delusions of the Electric Head, which went double platinum in the U.S. and won the MTV Music award for best Hard Rock/Rock video with “More Human Than Human.” Similar to previous installments, this album is packed with nods to horror/crime film and culture, including movies like The Curse of Frankenstein, Zombie, and Shaft. 
+Famed guitarist and frontman Josh Homme (Queens of the Stone Age, Eagles of Death Metal, Them Crooked Vultures, Screaming Trees, and The Desert Sessions) began his legendary career by co-founding Kyuss (named after the undead deity from Dungeons and Dragons) alongside drummer Brant Bjork. Due to a lack of venue space in Palm Beach, they used to run generators out into the desert to play all-night parties over the heads of local police. This helped establish the laid back regional sound of “Desert-rock.” Sidebar: Connor and I spent our first ten years of life in Phoenix, Arizona where our father introduced us to a lot of the local, much softer desert rock greats (Gin Blossoms, The Refreshments, etc.). Homme succeeded in refining a true low-end sound by plugging his guitar into vintage bass amps, an incredibly innovative strategy for the time. After a thinly produced first album, and a cult classic second album (Blues for the Red Sun), the band would cut their third and most revered album, Welcome to Sky Valley.
 
-After going back and listening to some of the earlier White Zombie stuff, the juxtaposition in their sound from beginning to end became much more defined. Their push towards heavier riffs and the style of groove metal primarily came from a desire to leave the New York noise scene. Call it “selling out” but this pivot was deliberate, and intended to appeal to a much wider audience and get people moving. In hindsight, we can see how that worked out for them. I personally love what the final sound of this band became, as my introduction to Rob Zombie was through his solo work. Similar to my feelings on groove metal band Sepultura, which we covered a few days ago, there’s no other style of metal that gets your head banging like this. Rob Zombie’s vocal production also adds a unique layer to his character, who is somewhat mystical. Give it that, they are still punks at heart, so enjoy some White Zombie.
+How do you make an album “like hell to play on a cd player” (Homme)? Kyuss found their solution by frontloading the first ten songs onto three tracks, with liner notes asking fans to “listen without distraction.” The kings of this subgenre, Sleep, would also employ this strategy in their notorious record, “Dope Smoker.” This unapologetic form of continuity blurs the lines between tracks, adding to the psychedelic or lifted experience, as it all feels like one piece. It is not like that was ever going to be an issue, as the album is a nonstop beatdown into effective riffing and So-Cal inspired lyrics, which feels uncommon given the current stoner metal palette. My favorite track, “Demon Cleaner,” when released as a single, included a B-side called “Day One” which was an instrumental tribute to Krist Novesselic and Dave Grohl (who would be an eventual collaborator in both QOTSA and Them Crooked Vultures) after the passing of Kurt Cobain. To me, this album screams stoner metal in a way that is impossible to measure against its own company, as its sound is so distinctive. The instrumentation transcends the common boundaries in the subgenre by being versatile in environmental appropriateness (I can listen to this anywhere is what I am saying. Officially, this record is one of my absolute favorites of the month.
 `;
 
-  const connorBlog = `For all the b-horror movie lovers, the sexually charged freaks, and those infatuated by the confusing hysteria of the Electric Head, White Zombie presents their final studio album.
-White Zombie, named after the 1932 Bela Lugosi horror flick, formed in the underbelly of New York City, with Sean Yseult on bass, Ena Kostabi on guitar, Peter Landau on drums and Rob Zombie taking the helm on vocals (although the lineup would change a few times before Astro-Creep’s release). As their members changed over time, so did their sound. Starting primarily in noise rock with a punk edge to them, they would steadily introduce heavier styles layered with electric rhythms and grooves to pair with the retro horror samples they caked onto their tracks. Instrumentally, each member would write for their respective instruments to fit the overall direction Rob was taking the song lyrically. Most of White Zombie’s writing has shown that they like to stay within the realm of sex-fueled, aggressive, horror inspired insanity that per interviews, were often a struggle to compromise on in respect to each member's individual desires for sound. This disagreement in creative direction would lead to tense interband feuds, and was one of the defining factors in the band's eventual breakup after their 1995 release:
-Astro-Creep: 2000 - Songs of Love, Destruction and Other Synthetic Delusions of the Electric Head
-Opening with the groovy tones of the Agony (Electric Head pt. 1) and quickly rips through 12 of the dirtiest, grittiest, heaviest tracks that could make bystanders lose their senses in its organized mess. On that note, this album utilizes those signature industrial music rhythms, machine noise, and electronic sound to pair with the band’s already established noise rock beginnings, creating a relatively fresh take on popular 70s genre (industrial music that is). There is a whole lot to unpack in the 50 minute span of the record, but boy is it an incredible ride for the ears. Unfortunately the group would break up due to a number of reasons, one notably being Rob and Sean ending their long term romantic relationship, making this the final White Zombie record.
-This album rules to the highest degree. I remember just flipping through my recommendations on Apple Music when “El Phantasmo and the Chicken-Run Blast-O-Rama” started pouring into my skull. “Is this fuckin Rob Zombie” I said under my breath, and from there I was absolutely hypnotized by its heavy groove and fascinating uniqueness within the realm of song construction (Mainly with its use of horror features to build transitions in the tracks). From earning an X in your head by track 3, to banging that X out by track 10, this album does nothing less than punch you in the gut, and should be experienced with the loudest set of speakers you can find. 
+  const connorBlog = `Doom Metallllll!!!!!!!
+Wait that’s wrong let’s try it again
+Stoner Metalllllllllll!!!!!
+There we go.
+Stoner Metal came about by the same means every other sub-genre did, Sabbath. That being, Stoner Metal (Stoner Rock) formed through the doom metal sounds of Sabbath, blended with the sweet tones of psych-rock and proto-metal. While it is not the main heuristic in deeming a band “stoner” or not, the genre references and takes heavy influence on cannabis culture, with bands like Electric Wizard and Sleep integrating marajuana into their lyrics, album art, and titles. Other qualities enjoyed by tokers around the globe include heavy groove metal influence along with low bass and electronic integration, often producing (on average) longer tracks. For the many groups we would be crazed to cover, we want to go take it back to 1994, with the hell-sent blues touched stoner metal masterpiece featuring Josh Homme on the guitar:
+Welcome to Sky Valley
+Kyuss, formed in Palm Desert California back at the tail end of the 80s, these cats spent almost a decade forming a “what-if?” band that had the potential to take metal by the horns. Endorsed by Kurt Cobain, the four man troupe might as well have created a grunge album the way they abuse that distortion, but that would be an oversimplification. You see, Welcome to Sky Valley crafts itself around a few stoner metal signatures, that includes clean tones in the guitars and heavy drums. So even with the distortion, they continue to spotlight those backing bass parts of which tickle the ears. Not unlike other famous stoner groups, they don’t rely on scratchy, screaming, bellowing vocal direction to carry the album. Instead they choose to mix between (what I feel) a particular range of clear vocal tones that add uniqueness (and coherency) to their lyrics. All of this pairs nicely with their vivid imagery of the desert, struggles with addiction, and of course, getting high. Unfortunately (and fortunately), the group would break up over creative differences and internal friction, which would lead to guitarist Josh Homme to form his own group, “Queens of the Stone Age”
+This was a surprise for me. Benjamin sent it my way, told me Homme was in the group, and said it was “very good”. He was honestly underselling it. This album, similar to what I have said in the past, rules to the fullest extent. It is a statement in rock n’ roll as a whole, and tears off bits and pieces from several genres including grunge, blues, heavy metal, and proto-metal to melt the face off anyone who dare pick it up at their local record store (It took me no longer than half the first track to send Benjamin the “oh my god” text). To be fair, there really is no better two words to describe something with so much punch, with so much flash, with so much heat. A true “face melter".
 `;
 
   return (
@@ -74,8 +77,8 @@ This album rules to the highest degree. I remember just flipping through my reco
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre="Industrial Metal"
-            text="Astro-Creep: 2000 - Songs of Love, Destruction and Other Synthetic Delusions of the Electric Head"
+            subgenre="Stoner Metal"
+            text="Welcome to Sky Valley"
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
@@ -103,16 +106,16 @@ This album rules to the highest degree. I remember just flipping through my reco
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="E0E0ynyIUsg"
-            videotitle="White Zombie - More Human Than Human"
-            choice="More Human Than Human"
+            youtubeId="B7Ske2eKX2g"
+            videotitle="Kyuss - Demon Cleaner (Official Video)"
+            choice="Demon Cleaner"
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId="vxo_CJzOUBw"
-            videotitle="White Zombie - Blur the Technicolor"
-            choice="Blur the Technicolor"
+            youtubeId="izzUxHYzN2c"
+            videotitle="Kyuss - Gardenia (Live in Italy 1995)"
+            choice="Gardenia"
             name="Connor"
           />
         </section>
@@ -121,7 +124,7 @@ This album rules to the highest degree. I remember just flipping through my reco
 
         <section id="spotify">
           <a
-            href="https://open.spotify.com/album/3HugnfabsMODIbxzwxS5xC"
+            href="https://open.spotify.com/album/2NU3mpjBFtZPUYjjT9pJoq"
             target="_blank"
             rel="noopener noreferrer"
           >

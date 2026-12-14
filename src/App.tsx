@@ -16,6 +16,7 @@ import RIS from "./Days/RIS";
 import TTD from "./Days/TTD";
 import BT from "./Days/BT";
 import LAD from "./Days/LAD";
+import AC from "./Days/AC";
 
 
 
@@ -41,6 +42,7 @@ function App() {
         <Route path="/bt" element={<BT />} />
         <Route path="/hell" element={<Hell />} />
         <Route path="/lad" element={<LAD />} />
+        <Route path="/ac" element={<AC />} />
       </Routes>
     </>
   );
