@@ -87,6 +87,7 @@ I will say above everything, this short dive into Swamp Metal has piqued my inte
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
+            year=""
           />
         </section>
 

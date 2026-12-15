@@ -86,6 +86,7 @@ All in all, I thoroughly enjoyed the record, and I will continue to scream “He
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
+            year=""
           />
         </section>
 

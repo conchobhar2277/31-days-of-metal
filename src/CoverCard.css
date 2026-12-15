@@ -47,6 +47,16 @@
   }
 }
 
+#album-year {
+  text-align: center;
+  font-size: 1.2em;
+  color: #fff;
+
+  @media (max-width: 768px) {
+    font-size: 1.2em;
+  }
+}
+
 #center-subtitle img {
   width: 60%;
   height: auto;

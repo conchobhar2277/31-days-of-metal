@@ -82,6 +82,7 @@ This album rules to the highest degree. I remember just flipping through my reco
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
+            year=""
           />
         </section>
 

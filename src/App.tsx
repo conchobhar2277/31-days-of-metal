@@ -17,6 +17,7 @@ import TTD from "./Days/TTD";
 import BT from "./Days/BT";
 import LAD from "./Days/LAD";
 import AC from "./Days/AC";
+import Joshy from "./Days/Joshy";
 
 
 
@@ -43,9 +44,11 @@ function App() {
         <Route path="/hell" element={<Hell />} />
         <Route path="/lad" element={<LAD />} />
         <Route path="/ac" element={<AC />} />
-      </Routes>
+        <Route path="/joshy" element={<Joshy />} /> 
+        </Routes>
     </>
   );
 }
 
 export default App;
+
