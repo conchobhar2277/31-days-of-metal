@@ -13,6 +13,8 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
+  const day = 16;
+
   return (
     <>
       {/* Header buttons for sections/pages
@@ -59,12 +61,12 @@ function Home() {
             <h1>31 DAYS OF METAL!</h1>
           </div>
           <CoverCard
-            subgenre={ID.getContentForDay(15).genre}
-            text={ID.getContentForDay(15).albumtitle}
+            subgenre={ID.getContentForDay(day).genre}
+            text={ID.getContentForDay(day).albumtitle}
             color="rgba(0, 0, 0, 0.8)"
-            albumimg={ID.getContentForDay(15).albumimg}
-            logoimg={ID.getContentForDay(15).albumlogo}
-            year={ID.getContentForDay(15).albumyear}
+            albumimg={ID.getContentForDay(day).albumimg}
+            logoimg={ID.getContentForDay(day).albumlogo}
+            year={ID.getContentForDay(day).albumyear}
           />
         </section>
 
@@ -74,12 +76,12 @@ function Home() {
           {/* want this to be pulled from area ben can write in */}
           <Card
             title="Ben's Thoughts"
-            text={ID.getContentForDay(15).bentext}
+            text={ID.getContentForDay(day).bentext}
             color="rgba(0, 0, 0, 0.8)"
           />
           <Card
             title="Connor's Thoughts"
-            text={ID.getContentForDay(15).connortext}
+            text={ID.getContentForDay(day).connortext}
             color="rgba(0, 0, 0, 0.8)"
           />
         </section>
@@ -89,16 +91,16 @@ function Home() {
         <section id="videos">
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId={ID.getContentForDay(15).youtubelinkBen}
-            videotitle={ID.getContentForDay(15).youtubetitleBen}
-            choice={ID.getContentForDay(15).songtitleBen}
+            youtubeId={ID.getContentForDay(day).youtubelinkBen}
+            videotitle={ID.getContentForDay(day).youtubetitleBen}
+            choice={ID.getContentForDay(day).songtitleBen}
             name="Ben"
           />
           <VideoCard
             color="rgba(0, 0, 0, 0.8)"
-            youtubeId={ID.getContentForDay(15).youtubelinkConnor}
-            videotitle={ID.getContentForDay(15).youtubetitleConnor}
-            choice={ID.getContentForDay(15).songtitleConnor}
+            youtubeId={ID.getContentForDay(day).youtubelinkConnor}
+            videotitle={ID.getContentForDay(day).youtubetitleConnor}
+            choice={ID.getContentForDay(day).songtitleConnor}
             name="Connor"
           />
         </section>
@@ -107,7 +109,7 @@ function Home() {
 
         <section id="spotify">
           <a
-            href={ID.getContentForDay(15).spotifylink}
+            href={ID.getContentForDay(day).spotifylink}
             target="_blank"
             rel="noopener noreferrer"
           >

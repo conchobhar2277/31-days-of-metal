@@ -81,6 +81,7 @@ So go check out this up-and-coming group screaming out of the Bay Area, and face
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
+            year="09/27/2024"
           />
         </section>
 

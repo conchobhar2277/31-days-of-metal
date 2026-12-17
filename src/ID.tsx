@@ -47,6 +47,34 @@ So fuck the record, and fuck the people.
         songtitleBen: "Snot",
         songtitleConnor: "Snot",
         spotifylink: "https://open.spotify.com/album/73HoiOlintxrZhZHV9zSda"
+    },
+
+    16: {
+        genre: "New Metal",
+        albumtitle: "Do or Die",
+        albumimg: new URL("./assets/Album-Covers/DOD.jpg", import.meta.url).href,
+        albumlogo: new URL("./assets/logos/MM.png", import.meta.url).href,
+        albumyear: "02/21/2025",        
+        bentext: `We went through a few options for today’s group, sifting through genres and nationalities, till the point where we asked ourselves, why aren’t we looking around here? While choosing a young band emulating an older sound might make some readers scoff, the intention behind picking Mean Mistreater was to open a much larger conversation about the validity of these groups.
+
+Mean Mistreater (named after the Muddy Waters song) comes out of the working class corner of Austin, kicking off around 2022 with a hunger for flashy guitars and that old school thrash power. Their 2025 release Do or Die packs all this influence into a punk driven 28 minute package, making it truly all killer. There are those albums you listen through and just know the band was having a good time making it, and this is one of them. It feels like they never put down their instruments, and in its greatest complement, the drumming has a surprising technicality not explored as often in thrash.
+
+So why may this album create some dissonance across the metal community? Like in any genre, inspiration has its ceiling. At some point you crossover into pure emulation, and without a strand of originality to hang onto, why should one subject themselves to your music? There’s another crowd of fanatics that finds enjoyment in the charm of emulation, maybe because it reminds them of a different time or place in their life. I have seen both sides of this concrete line, and I view it simply, if there is a clear approach, where one is not selling this music as something breaking barriers, but rather a reinterpretation of or expression through an older sound, then I think it keeps its worth. In fact, for some albums, like the band Sylvie’s recent release New Season, it can really support and enhance the message. Do or Die leans into this idea, and reaches their goal through the eyes of a different era. There is no desire to make themselves distinctive by anything other than the music itself, although it would be easy to accept labels like “female-fronted” and “NWOTHM” (New Wave Of Traditional Heavy Metal). These metalheads are simply in it for the ride, and they are doing one hell of a job at it.
+`,
+        connortext: `New Metal.
+But didn’t we do that yesterday? 
+Jokes aside, Benjamin and I wanted to highlight a group that emerged from the last decade or so. With only 566 monthly listeners, Mean Mistreater is crawling up from the Austin underground, bringing with them revived heavy metal grooves and thrash metal slams of an older generation. They keep with a similar formula: fast, consistent, and heavy, all the while having their biker style “road dog” lyrics belted by front woman, Janiece Gonzalez. While ‘Mistreater might have formed in the recent past (2023), the band brings various talent from previous bands such as Wild Eyes, The Roller, and War Cloud, all in all helping to form this behemoth of old-school metal sound in their 2025 release:
+Do or Die
+Do or Die packs 8 tracks into a mean (pun intended) second studio release, fitted with all the anger backed thrash any metal-head could want. From the ripping opener, Killer Red, to their epic closer, Release the Wolf, Mean Mistreater takes a page out of electric groups of the past including W.A.S.P. and Judas Priest with jaw dropping guitar solos and speedy drum patterns to support their star-powered vocalist.
+A short album, running 27 minutes total, Do or Die is a truly entertaining jolt of that pre-21st century glam-metal/thrash goodness. Reminding me of personal favorites such as Faster Pussycat, Motley Crue, Metallica, and Cinderella these cats know how to shred, with Gonzalez’ sheer force as a front wrapping the edgy bow on this gift of an album from my second home of Austin, Texas. If you want something new, fun, and loaded with the old metal sounds to scratch that lost itch of the late 80s, check out Do or Die by Mean Mistreater.
+`,
+        youtubetitleBen: "Release the Wolf (Youtube)",
+        youtubetitleConnor: "Release the Wolf (Youtube)",
+        youtubelinkBen: "Its4WXWOctA",
+        youtubelinkConnor: "Its4WXWOctA",
+        songtitleBen: "Release the Wolf",
+        songtitleConnor: "Release the Wolf",
+        spotifylink: "https://open.spotify.com/album/6D2Ve0aLe1ZFjOyIYusUHQ"
     }
 };
 

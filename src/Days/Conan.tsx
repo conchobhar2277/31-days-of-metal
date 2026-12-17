@@ -88,7 +88,7 @@ Blood Eagle.
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
-            year=""
+            year="02/28/2014"
           />
         </section>
 

@@ -86,6 +86,7 @@ It’s all Black Sabbath.`;
             color="rgba(0, 0, 0, 0.8)"
             albumimg={sabbath1}
             logoimg={sabbath1logo}
+            year="02/13/1970"
           />
         </section>
 

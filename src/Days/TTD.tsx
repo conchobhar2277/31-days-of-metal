@@ -87,7 +87,7 @@ But at the end of the day that is the fun part of subjective topics, and the fac
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
-            year=""
+            year="12/21/1994"
           />
         </section>
 

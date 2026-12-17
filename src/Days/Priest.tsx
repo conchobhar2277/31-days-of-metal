@@ -81,6 +81,7 @@ It is almost a shame we are covering this album so early on because it is just t
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
+            year="02/10/1978"
           />
         </section>
 

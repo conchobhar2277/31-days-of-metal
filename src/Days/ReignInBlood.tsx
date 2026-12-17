@@ -87,6 +87,7 @@ So happy 40th anniversary to Reign in Blood by the gods of thrash metal themselv
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
+            year="10/07/1986"
           />
         </section>
 

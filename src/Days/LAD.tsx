@@ -88,7 +88,7 @@ To keep it short, if you have never experienced Maiden, take this as your sign t
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
-            year=""
+            year="10/14/1985"
           />
         </section>
 

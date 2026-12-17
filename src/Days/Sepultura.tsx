@@ -81,7 +81,7 @@ I love you Grandma.
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
-            year=""
+            year="03/12/1996"
           />
         </section>
 

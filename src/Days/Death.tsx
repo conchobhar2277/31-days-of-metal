@@ -87,7 +87,7 @@ We still have a lot of the month left and I am more than excited to cover some i
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
-            year=""
+            year="08/31/1998"
           />
         </section>
 

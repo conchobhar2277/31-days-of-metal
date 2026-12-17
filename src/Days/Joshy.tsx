@@ -85,7 +85,7 @@ This was a surprise for me. Benjamin sent it my way, told me Homme was in the gr
             color="rgba(0, 0, 0, 0.8)"
             albumimg={albumcover}
             logoimg={logo}
-            year=""
+            year="06/28/1994"
           />
         </section>
 
