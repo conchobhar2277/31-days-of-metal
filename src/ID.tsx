@@ -75,6 +75,32 @@ A short album, running 27 minutes total, Do or Die is a truly entertaining jolt 
         songtitleBen: "Release the Wolf",
         songtitleConnor: "Release the Wolf",
         spotifylink: "https://open.spotify.com/album/6D2Ve0aLe1ZFjOyIYusUHQ"
+    },
+
+    17: {
+        genre: "Hair Metal",
+        albumtitle: "Wake Me When It's Over",
+        albumimg: new URL("./assets/Album-Covers/WMO.jpg", import.meta.url).href,
+        albumlogo: new URL("./assets/logos/FP.png", import.meta.url).href,
+        albumyear: "08/28/1989",        
+        bentext: `The formation and popularity of hair metal was inevitable. We can consider our earliest pioneer of what would become this trimmed style of popular rock to be eclectic frontman Jim Morrison (The Doors), otherwise known as “The Lizard King.” His dangerous mug became iconic, and inspired a wave of metal groups to start wearing their hair long and shaggy, in a strong wave of androgyny. This aesthetic traveled the world and back to Los Angeles, where it rested in the hands of the 80’s club scene, blooming out of rooms like the Troubadour and the Whiskey a-Go-Go. Lyrically it was unsurprisingly sexual in nature and vocally the genre focused on the falsetto, in order to blur these lines between gender norms. There could be nothing flashier, and nothing more provocative.
+
+Faster Pussycat, named after Russ Meyer's cult movie Faster, Pussycat! Kill! Kill!, found themselves at the center of this sunset strip mecca, captivating other legends such as Axl Rose (who attended their first show) and chattering American with MTV bans and penthouse legends. Their claim to fame would come with the release of their second album, Wake Me When It's Over. With over an hours worth of content, this album drifted away from their sleaze rock origins into much deeper, more emotionally rich territory, most notably with their big hit, “House of Pain,” an ultimate rock ballad about an absent father and unrequited connection (with a young Michael Bay directing the music video). I am in love with this album, to me it represents everything genuine in the hair metal subgenre. Over any of these other categories, hair was squeezed for all it had commercially. Becoming a caricature of itself was the sacrifice it had to make in order to achieve the widespread impact it had. Faster Pussycat never achieved stadium fame, which ended up working in their favor, authentically speaking. The backbone of this subgenre, that truly led to its impact on grunge and 90’s alternative, was written through this album, much more so than the Leppard and Crue records, in my amateur opinion. If you love this, go check out bands like Cinderella, Firehouse, and the gateway to grunge, Mother Love Bone. It is hair or nothin’ people. 
+`,
+        connortext: `Hair Metal, Glam Metal, a bunch of dudes emptying hair spray cans and singing about strip clubs, sex, and bikes. 
+For all the titles that surround this sub-genre, it all boils down to a grittier, more aggressive spin on classic rock and blues. The term “Hair Metal” was actually coined to demean these less heavy “wannabee” thrash artists that focus more on their own personal looks and stage iconography than the technical skill behind shredding a guitar. This of course is an insult to the incredible talent to come out of Hair Metal, including guitar legends such as Mick Mars, Eddie Vanhalen, and C.C. Deville, along with their equally as electric frontmen (Vince Neil, David Lee Roth/Sammy Hagar, and Bret Michaels). While their instrumentals might be slightly less technical and their lyrics surround more sexual themes than the average 80s/90s metal group, these artists construct songs using the same metal elements all other sub-genres build off of, featuring distorted basses, speedy drum patterns, and wiry guitar riffs. All of this and more is exemplified in spectacular fashion over the 60 minute duration of:
+Wake Me When It’s Over
+Pussycat’s debut might bring a strong argument of musical superiority with its hair grease swings and raw force, their second album is where we see this group thrive. Instead of focusing on one cohesive sound throughout the record, they sprinkle in a little of everything, including the bluesy rhythmic bass of “Gonna Walk” to the heavy metal guitar tone of opener “When There’s a Whip There’s a Way”. Frontman Taime Downe takes the helm writing this oldie, speaking on remarkably contemporary issues surrounding abortion as well as his personal troubles growing up with an absent father, with their smash hit “House of Pain” putting them on the map in rock radio. Pussycat still kills stages to this day, and this often forgotten testament to the talent and variety behind hair metal still entertains listeners to this day.
+I fell in love with this album in my later high school years, and with my top artists being Motley Crue and Def Leppard at the time, it doesn’t surprise me how often I would come back to such an incredible album. Truly, I have so much fun listening through each track’s increasing variety, progressing from a Rankin/Bass Lord of the Rings reference (When There’s a Whip There’s a Way), to its beautiful power ballad closer “Please Dear”, it packs all the biker gang chains and hair spray glam any early 20s rebel could ask for. 
+Keeping it short once again, if you want a break from the low bellows and confusing (but gnarly ) transitions of this month’s stacked cast of groups, go check out a personal favorite of mine, and continue to fall in love with it just as I have.
+`,
+        youtubetitleBen: "Faster Pussycat - House Of Pain (Official Video)",
+        youtubetitleConnor: "Faster Pussycat - Please Dear",
+        youtubelinkBen: "eunWuKxfAC8",
+        youtubelinkConnor: "H8dzp8Olzgw",
+        songtitleBen: "House of Pain",
+        songtitleConnor: "Please Dear",
+        spotifylink: "https://open.spotify.com/album/37X0TI6pz7fSg2aUREHzys"
     }
 };
 

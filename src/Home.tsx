@@ -13,7 +13,7 @@ function Home() {
   const navigate = useNavigate();
   const thoughtsRef = useRef<HTMLTextAreaElement>(null);
 
-  const day = 16;
+  const day = 17;
 
   return (
     <>

@@ -19,6 +19,7 @@ import LAD from "./Days/LAD";
 import AC from "./Days/AC";
 import Joshy from "./Days/Joshy";
 import Snot from "./Days/Snot";
+import ROD from "./Days/ROD";
 
 
 
@@ -47,6 +48,7 @@ function App() {
         <Route path="/ac" element={<AC />} />
         <Route path="/joshy" element={<Joshy />} /> 
         <Route path="/snot" element={<Snot />} />
+        <Route path="/rod" element={<ROD />} />
         </Routes>
     </>
   );
