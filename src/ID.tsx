@@ -134,9 +134,65 @@ So whether you’re a Gaga fan and take after her personal favorite “Hit the L
         songtitleBen: "Hit The Lights",
         songtitleConnor: "Jump in the Fire",
         spotifylink: "https://open.spotify.com/album/0vNBQof86Lv5gLuf26ML7o"
+    },
+
+    19: {
+        genre: "Sludge Metal",
+        albumtitle: "Paegan Terrorism Tactics",
+        albumimg: new URL("./assets/Album-Covers/AB.jpg", import.meta.url).href,
+        albumlogo: new URL("./assets/logos/AB.png", import.meta.url).href,
+        albumyear: "11/12/1996",        
+        bentext: `Before landing on For He Is Raised, an original painting by physician and assisted-suicide advocate Dr. Jack Kevorkian, Acid Bath planned on slapping a reverse negative picture of a freshly severed goat head on their 1996 final studio album, Paegan Terrorism Tactics, which they received from a fan in Mexico after a show. It depicts a Christ-like figure being carried out of a series of easter eggs by large rabbits, a nod to the inescapable nature of Pagan tradition, regardless of the church’s push to wash over them. Ironically, I believe this undeniablility is very reflective of the metal-genre as a whole. Metal music at one point seemed to be the assumed direction that rock was taking, and after many attempts to snuff it out of the public consciousness, it just keeps coming back. Even today, we find the youth exploring a variety of metal tastes, reissuing the genre for a new day.
+
+So that is how the majority knows Acid Bath. As Gen Z looks back 20-30 years and rediscovers the music of that age, bands that were seemingly forgotten about gain new life in often greater circumstances, citing Panchiko and Hum as examples. The New Orleans rockers made only two (legendary) records and split in 1997 following Bassist Audie Pitre’s tragic death and a string of low turnouts on the road. In 2024 they would reunite in stadiums playing all across the U.S and Europe. I can’t go to a show without seeing someone wearing a When The Kite String Pops t-shirt or hearing their iconic sludge style in the current array of young guns. As mentioned earlier this month, “Sludge” is a regional title meant to relate to the dark, doom metal sound coming out of the south at the time. 
+
+Paegan Terrorism Attacks sends Acid Bath off just like how they came in, with a wall of sound meant to tear apart the listener's ear, just to restitch it back together with Dax Riggs’s iconic vocals. To add, Riggs’s low fidelity vocal tracking not only creates a satisfying juxtaposition in the instrumentals abrasive style, but also inspired later metal vocalists such as Slipknot’s Corey Taylor. Woven together with black metal riffs, newly introduced to the band. Their tight psychedelic element shines in tracks like “Venus Blue,” transporting the audience through a swamp of angry noise. It is a testament to their first record that this one is somehow the less successful addition in their discography. There are consistent themes of resurrection, sacrifice, hypocrisy, and of course, death. More than any other band on this list, it surprises me most that these guys were not massively popular in their age, as in just two albums they elevated the genre in both style and substance. I guess it just took the world nearly 30 years to catch up to what Acid Bath was putting down.
+`,
+        connortext: `A little more refined than Swamp Metal, Sludge Metal is the muddy base to many of these sub-genres. While the actual origins of the name are debated, it popped up around the mid 80s and was often used to describe slow, thick, low “sludgy” sounds as if you were trying to pull yourself through a vat of honey. Groups such as Melvins and Eyehategod abused these sweet tones and tempo changes, establishing the sub-genre as a favorite among metal heads, but at the turn of the decade the swamps of Louisiana would give the aspiring devils of the world an incredible influence.
+Acid Bath came out of Houma, Louisiana, and with them they brought not only their immensely hardcore debut “When the Kite String Pops”, but through it displayed their unique combination of sludge sounds, progressive style, and most importantly their signature vocals, switching from high screams to operatic melodies. These vocals would go on to inspire fan favorite group Slipknot, and only two years after their studio debut would they release their last album:
+Paegan Terrorism Tactics
+30 years ago, we got a look into the sprawling chaos formed through stories of dark folklore, gothic romance, and issues with drug abuse. It’s not an album that wants to be tied down, but rather it is one that makes use of all its resources, pulling rhythms and techniques from stoner groups, industrial/electronic sound, and progressive rock opera. Not only that, but the group would cite acts like Depeche Mode and the Doors as influences, straying away from what many might trace their sound back to. Through means of their controversial album covers and even more controversial lyrics, the small group made its way through an opening circuit of shows, backing groups such as Crowbar and Cannibal Corpse, and the album was famously put together on the road while touring for said ‘94 debut. But tragedy struck in 1997, just a year after its release, when their bassist was involved in a car accident, prompting the band to break up. 
+The production and release of Paegan Terrorism Tactics had fans and those curious speculating a greater push by Acid Bath out of supporting gigs and into the main stream of the metal sphere, and while they might not have achieved that in the 90s, their grand resurgence in 2026 has proven they are more relevant and iconic than ever.
+`,
+        youtubetitleBen: "Acid Bath - 13 Fingers (Live 1995)",
+        youtubetitleConnor: "Acid Bath - Paegan Love Song. Live in Hollywood, CA. 3/2/1996",
+        youtubelinkBen: "rdbexD9Kqgg",
+        youtubelinkConnor: "fbZhqm79xeA",
+        songtitleBen: "13 Fingers",
+        songtitleConnor: "Paegan Love Song",
+        spotifylink: "https://open.spotify.com/album/6tF1cN3VtqVR85ZOyJoRPS"
+    },
+
+    20: {
+        genre: "Progressive Metal",
+        albumtitle: "Fear Inoculum",
+        albumimg: new URL("./assets/Album-Covers/Tool.png", import.meta.url).href,
+        albumlogo: new URL("./assets/logos/tool.png", import.meta.url).href,
+        albumyear: "08/30/2019",        
+        bentext: `As we near Christmas day, I love to partake in the yearly tradition of a coordinated Christmas film list. At my prime spot is The Muppets Christmas Carol, one of my all time favortie movies. The production of this movie would be held at the Jim Henson Company lot, with the soundtrack being recorded in its house studio. Roughly 30 years later Danny Carey would be using the same studio to record his drum tracks for Tool’s fifth studio album, Fear Inoculum. 
+
+Carey initially pitched the album as one continuous song, which would be worked into the three interludes scattered throughout the record. It includes all the classic, unusual idiosyncrasies that the great Prog-Metal band is known for. The number Seven acts as a motif in tracklist, lyricism, and instrumentally (time signature). The visuals attached to the album were mainly directed by guitarist Adam Jones, representing duality and the pull between light and dark. When the vinyl and CD released, it included a plethora of easter eggs, added textures and content for the fans to uncover. 
+
+Before we continue, let's talk about progressive metal, what does that mean? In its simplest form, it is just fusion, specifically focusing on jazz (in time signature) and psychedelic elements. This eclectic subgenre has expanded and transformed in definition wildly over the course of its history (beginning popularly with King Crimson). Danny Carey, in both a tribute to drummer Billy Cobham and a nod at this fact of their style, wrote and cut the complex rhythm section for “Chocolate Chip Trip.” My favorite track, Pneuma, focuses on a spiritual awakening, or a shared human consciousness, which is very fitting for a band like this considering their notorious live atmosphere. Outside of the expected power that blows me away everytime with this band, the only other thoughts that I had off listen is: when are we getting more? We have now gone seven years (get it now?) without another release and fans are eager for more of this math-based ear candy. Tool is the greatest band, ‘nuff said.
+`,
+        connortext: `Progressive Metal. I argued with Benjamin for 15 minutes about Rush and how they were often considered one of the forefathers of prog metal, but he refused to concede and let us cover them given they appeal more to prog rock than anything… so I guess we have to do Tool instead.
+Let’s talk about the term “Progressive” in describing a genre first. Progressive Rock, Progressive Metal, Progressive Pop, whatever genre you want to slap the word in front of, all obviously share similar technical and musical qualities. These qualities consist/can consist of a blend between jazz, classical, electronic pop, rock… essential any and every genre. So what is distinct about it? Why can’t you pretty much just label it as a clumsy mulch of noise? Well, the real meat of progressive music comes from its shift from a standard of songwriting focused on a formulaic verse-chorus way of writing, to a transformative blend of key signature/tempo changes to match their equally sprawling mixture of genre techniques and sounds.
+And on the Mt. Rushmore of these weird oddities in music history, comes Tool. A group hailing from LA, the likes of Maynard James Keenan, Adam Jones, Danny Carey, and Paul D’Amour (now Justin Chancellor on bass guitar) would hold the metal community in a trance with their impressive talent supported by their equally as wicked music videos (“Schism” having a particularly famous video worth checking out). Not only would these cats build a name for themselves through Tool inseparable from legendary status, but also explore other forms of progressive rock through means of bands like A Perfect Circle (Keenan), Puscifer (Keenan), BEAT (Danny Carey), and many other side projects. While their relatively small run of studio releases (5) include heavy hitters such as “Undertow” and “Lateralus”, their last recorded album is where we center today’s coverage on:
+Fear Inoculum.
+Releasing in 2019, 13 years after their experimental (they are all experimental) 4th record, “10,000 Days”, Fear Inoculum takes us back to their debut, with a focus on brain fogging guitars and intriguing drum patterns that switch every so often to keep each of their 10 minutes long songs from growing stale or generic. With the band having matured by this point, the lyrical direction looks toward growing old and wrestling with the fears of mortality. Shifting away from lyrics, the album fills space with their low bass and heavy transitions, found both instrumentally and through Maynard’s vocals, but the real jewel in the crown comes from Carey. Regarded as one of the greatest drummers of all time, he takes his spectacular technique and poise as a musician, and smashes it with his strength as a rock star, to both back and guide each song to its perfect end. We get nice tastes here and there of those heavy bursts of metal energy such as is “7empest”, along with the jazz influence of their title track opener “Fear Inoculum”, all in all giving listeners a new taste with each of their ten tracks. Like I stated earlier, it plays into the common trope of long jams and crafted ballads to showcase said talent, making most songs in this album fall between the 8-12 minute length. This helps to form an atmosphere around each song, and absolutely argues each song as an experience to be listened to over casual background tunes.
+While this album might not be their most well regarded, it does not take away its validity as a unique installment in Tool's tenure as a group, forever having been touched by the hands of these metal gods.
+`,
+        youtubetitleBen: "Danny Carey | Pneuma by Tool (LIVE IN CONCERT)",
+        youtubetitleConnor: "Tool- 7empest | Live in Amsterdam at Ziggo Dome 19.05.2022",
+        youtubelinkBen: "FssULNGSZIA",
+        youtubelinkConnor: "b22dz5ymItY",
+        songtitleBen: "Pneuma",
+        songtitleConnor: "7empest",
+        spotifylink: "https://open.spotify.com/album/7acEciVtnuTzmwKptkjth5"
     }
 };
 
 export function getContentForDay(day: number){
     return homeContent[day];
 }
+

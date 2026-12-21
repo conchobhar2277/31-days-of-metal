@@ -23,6 +23,8 @@ import snot from "./assets/Album-Covers/GS.jpg";
 import DOD from "./assets/Album-Covers/DOD.jpg";
 import WMO from "./assets/Album-Covers/WMO.jpg";
 import Met from "./assets/Album-Covers/KEA.jpg";
+import AB from "./assets/Album-Covers/AB.jpg";
+import tool from "./assets/Album-Covers/Tool.png";
 
 function Calendar() {
     const navigate = useNavigate();
@@ -64,9 +66,9 @@ function Calendar() {
                     <CalenderEntry title="12/15/31" img={snot} onClick={() => navigate("/snot")} />
                     <CalenderEntry title="12/16/31" img={DOD} onClick={() => navigate("/ROD")} />
                     <CalenderEntry title="12/17/31" img={WMO} onClick={() => navigate("/fp")} />
-                    <CalenderEntry title="12/18/31" img={Met} onClick={() => navigate("/")} />
-                    <CalenderEntry title="12/19/31" img={mark} onClick={() => navigate("")} />
-                    <CalenderEntry title="12/20/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/18/31" img={Met} onClick={() => navigate("/kea")} />
+                    <CalenderEntry title="12/19/31" img={AB} onClick={() => navigate("/ab")} />
+                    <CalenderEntry title="12/20/31" img={tool} onClick={() => navigate("/")} />
                     <CalenderEntry title="12/21/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/22/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/23/31" img={mark} onClick={() => navigate("")} />

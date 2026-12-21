@@ -2,6 +2,7 @@
 import About from "./About";
 import Hell from "./Days/Hell";
 import Conan from "./Days/Conan";
+import KEA from "./Days/KEA";
 import { Routes, Route } from "react-router-dom";
 import Home from "./Home";
 import Calendar from "./Calendar";
@@ -51,6 +52,9 @@ function App() {
         <Route path="/snot" element={<Snot />} />
         <Route path="/rod" element={<ROD />} />
         <Route path="/fp" element={<FP />} />
+        {/* KEA == new template that changes by day rather than creating new day */}
+        <Route path="/kea" element={<KEA day={18} />} />
+        <Route path="/ab" element={<KEA day={19}/>} />
         </Routes>
     </>
   );
