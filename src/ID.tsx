@@ -189,6 +189,39 @@ While this album might not be their most well regarded, it does not take away it
         songtitleBen: "Pneuma",
         songtitleConnor: "7empest",
         spotifylink: "https://open.spotify.com/album/7acEciVtnuTzmwKptkjth5"
+    },
+
+    21: {
+        genre: "International",
+        albumtitle: "From Mars to Sirius",
+        albumimg: new URL("./assets/Album-Covers/MTS.jpg", import.meta.url).href,
+        albumlogo: new URL("./assets/logos/gojira.png", import.meta.url).href,
+        albumyear: "09/27/2005",        
+        bentext: `We included many international focused assignments over the course of this blog, similar to how we ran 31 Days of Punk last year. In the metal world, at least from a western point of view, it is impossible to think of the word “international" without associating it with Gojira, the French rockers that have taken over the planet since their late 90’s inception. After rocky beginnings, pleading to just get their earliest albums distributed in local shops, they would catch their wave of fame with their 2005 record From Mars to Sirius. 
+
+I think, to put it simply, this is one of those metal albums that make you instantly fall in love with the genre. Rather than pigeonhole themselves into one singular style of fashion, they blend elements of thrash, prog, groove, etc. to achieve a truly unique sound. Instrumentally a lot of this album is built off of the constantly moving rhythm section, so if you are not into constant double kicking this album will feel like a torture device. The theme, from Mars to Sirius, or from war/chaos to peace is a strong concept that this record is clearly devoted to from beginning to end, as the lyricism promotes these two poles at their respective points in the run time. The arbiter of this transformation is represented by the whale, whose echoes are interwoven throughout the album, like the ferryman helping the listener across The River Styx. 
+
+The ultimate track, Flying Whales, would become this band's first boundary crossing hit. When it’s performed live, their fanbase participates in a rather silly tradition of throwing inflatable whales across the crowd, not dissimilar from other chaotic crowd traditions like the water throwing ritual of Widespread Panic’s “Chilly Water.” While not my first time hearing them, like many others the first realization of this band's true seat of power in the world metal complex would be at the 2024 Paris Olympics, where they had, in my opinion, the most badass opening ceremony performance of “Mea Culpa.” I believe, regardless of interest or disinterest in metal, that this is one of those definitive rock albums that everyone should give at least one listen to. I equate it to something like Dark Side of the Moon or Nevermind. These are artifacts of the genre that are also just absolute ear candy to listen to, so go take flight. 
+`,
+        connortext: `For our second international day we are pleased to cover the 2024 Summer Olympic Games opener and native-french powerhouse, Gojira. 
+Formed by two brothers in Ondres, France, Gojira has become a household name among metal, ringing in the new century with the roars of beasts and power of the sun, they continue to evolve their striking sound to this day. Their current troupe consists of Joe Duplantier on vocals and guitar, Mario Duplantier on the drums, Christian Andreu on guitar, and Jean-Micheal Labadie on the bass guitar. Together, they have grown their discography to 7 studio albums over the course of 30 years, including 2005’s powerhouse, heavy metal church, incredible concept record:
+From Mars to Sirius
+Star Trek IV: The Voyage Home. Why does this matter? Two words:
+Space.
+Whales.
+Gojira wrote this album with a story to guide it. Mars, representing war, has been environmentally devastated (with many likening it to Earth) and so the protagonist who narrates the album must find the flying whales in order to travel to Sirius C where they learn about the “master race”, and eventually bring back their learned knowledge to heal Mars.
+In similar fashion, Star Trek IV had featured space whales (earthbound humpback whales on a Klingon spaceship) that represented pitfalls in society’s treatment of the environment, including other species such as the whales. Fans often point out the cross-section between the two pieces of media, but Gojira has not publicly cited the movie as a reference.
+Among its incredible message and gripping plot, the album is brutal in its musical execution. Utilizing heavy transitions on the guitar along with thrash-like solos, they rip through 12 stellar tracks, writing each to fit their ethereal vibes, while making all distinct enough so as not to blend into mush. On top of this, it is supported by clear, raw, rage inducing, BRUTAL drums, abusing the double kicks to their fullest extent. It helps give the album that speedy “evil” feeling but all the while they ensure it is not too complicated to follow both lyrically and musically.
+As Benjamin and I were discussing this album he said to me, “It is the Dark Side of the Moon of metal records”. Whatever that means. 
+However I will concede that this album is fantastic. It reminds me of the sickness behind the killer vocals, paired with the occasional melodic stanza depicting its contemporary story. Its sound is reminiscent of the Slipknot/Acid Bath sound mixed with the speed and weight of metal core groups such as Spiritbox, all of which I already enjoy immensely. We also get a good look into the talent of this group, featuring their impressive stamina on their ranging lengths of songs, but also their transitions from heavy metal into jazzy fills and technically challenging solos. Overall, I was wildly pleased with this record, and I believe both lyrically and musically, it is a necessity to listen to it.
+`,
+        youtubetitleBen: "Gojira - Flying Whales (Live At Brixton Academy, London)",
+        youtubetitleConnor: "Gojira - Hellfest 2013 - Where Dragons Dwell",
+        youtubelinkBen: "Qqg8bsDayak",
+        youtubelinkConnor: "nBLaTY1Rec0",
+        songtitleBen: "Flying Whales",
+        songtitleConnor: "Where Dragons Dwell",
+        spotifylink: "https://open.spotify.com/album/0AvFF0HlQYvYKHaRURGZBs"
     }
 };
 

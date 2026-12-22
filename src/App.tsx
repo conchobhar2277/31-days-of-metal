@@ -55,6 +55,7 @@ function App() {
         {/* KEA == new template that changes by day rather than creating new day */}
         <Route path="/kea" element={<KEA day={18} />} />
         <Route path="/ab" element={<KEA day={19}/>} />
+        <Route path="/tool" element={<KEA day={20} />} />
         </Routes>
     </>
   );
