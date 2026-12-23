@@ -26,6 +26,7 @@ import Met from "./assets/Album-Covers/KEA.jpg";
 import AB from "./assets/Album-Covers/AB.jpg";
 import tool from "./assets/Album-Covers/Tool.png";
 import goj from "./assets/Album-Covers/MTS.jpg";
+import sigh from "./assets/Album-Covers/goh-ka.jpg";
 
 function Calendar() {
     const navigate = useNavigate();
@@ -70,8 +71,8 @@ function Calendar() {
                     <CalenderEntry title="12/18/31" img={Met} onClick={() => navigate("/kea")} />
                     <CalenderEntry title="12/19/31" img={AB} onClick={() => navigate("/ab")} />
                     <CalenderEntry title="12/20/31" img={tool} onClick={() => navigate("/tool")} />
-                    <CalenderEntry title="12/21/31" img={goj} onClick={() => navigate("/")} />
-                    <CalenderEntry title="12/22/31" img={mark} onClick={() => navigate("")} />
+                    <CalenderEntry title="12/21/31" img={goj} onClick={() => navigate("/gojira")} />
+                    <CalenderEntry title="12/22/31" img={sigh} onClick={() => navigate("/")} />
                     <CalenderEntry title="12/23/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/24/31" img={mark} onClick={() => navigate("")} />
                     <CalenderEntry title="12/25/31" img={mark} onClick={() => navigate("")} />

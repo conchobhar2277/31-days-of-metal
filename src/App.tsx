@@ -56,6 +56,8 @@ function App() {
         <Route path="/kea" element={<KEA day={18} />} />
         <Route path="/ab" element={<KEA day={19}/>} />
         <Route path="/tool" element={<KEA day={20} />} />
+        <Route path="/gojira" element={<KEA day={21} />} />
+        <Route path="/sigh" element={<KEA day={22} />} />
         </Routes>
     </>
   );

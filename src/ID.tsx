@@ -222,7 +222,36 @@ However I will concede that this album is fantastic. It reminds me of the sickne
         songtitleBen: "Flying Whales",
         songtitleConnor: "Where Dragons Dwell",
         spotifylink: "https://open.spotify.com/album/0AvFF0HlQYvYKHaRURGZBs"
+    },
+
+    22: {
+        genre: "Under 100k Monthly Listeners",
+        albumtitle: "Goh-Ka",
+        albumimg: new URL("./assets/Album-Covers/goh-ka.jpg", import.meta.url).href,
+        albumlogo: new URL("./assets/logos/goka.webp", import.meta.url).href,
+        albumyear: "09/04/2026",        
+        bentext: `After hearing of their cover of John Coltrane’s “Spiritual” it became obvious that Japanese metal group Sigh would have to be included in this month's lineup. In their now 13 record discography, they have shaped the acts as the cutting edge of where traditional Japanese music could slice. Where routes in jazz or pop music may be easy, it would be a seemingly ludicrous task to incorporate instruments like the Tambla into black metal riffs and vocal curdles, nonetheless these demons did it. Beyond instrumentation, which is not dissimilar to true orchestral arrangement, their themes often surround traditional Japanese folklore, which leads us into the album of the day, Goh-ka.
+
+The Japanese word "goh-ka" carries three distinct meanings: infernal fire that scorches sinners, an apocalyptic fire that destroys the world, and karma. This album leans on its interpretation of Buddhist philosophy, specifically on mortality, with its central theme surrounding the nine stages of decomposition, drawing its parallel to the featured tracks on the album, “Kuso-shi 1, 2, and 3,” “Kuso-shi 4, 5, and 6,” “Kuso-shi 7,” and “Kuso-shi 8 and 9” (being an 11 minute barn burner to close the album). My favorite track, “Anzenshokon,” bears an uncanny resemblance to Black Sabbath’s “Planet Caravan” (remember at the beginning when we said that it’s all Sabbath?). Both in chord structure and its dead giveaway, the soft vocal effects, that are kind of warbly and psychedelic in nature. 
+
+That is this band's wildcard. Rather than settle on just eclectic sound through the implementation of traditional, rooted instrumentation, Sigh adds an entrance into the world of psychedelia, specifically hinging on drawn out soundscapes and a cited influence on the Beatles and Doors. Whichever way you spin it, there really is not another band out there like Sigh. And if you are a big fan of these well planned concept albums that layer the metal genre, these guys for sure have a seat at the big kids table. With their first U.S. tour in 18 years happening just a couple months prior to this blog, maybe we all see Sigh down the road. Happy Listening.
+`,
+        connortext: `“Don’t judge a book by its cover” they say. That’s exactly what I did to pick today’s album.
+Featuring art by Maciej Kamuda, Sigh’s 2026 release is yet another addition to their extensive discography spanning back to 1993, where they debuted their experimental black metal genius. Sigh formed through means of the underground Tokyo rock scene, and since 1989 have filled rooms with their weirdly captivating sound, throwing around progressive metal techniques with thrash consistency and guttural black metal vocals. All the while their relatively recent incorporation of traditional Japanese instruments such as the Shamisen has brought a cool cultural spin to their already incredible sound. The 3 piece group currently has Nozomu Wakai hammering guitar, Mika Kawashima (Dr. Mikannibal) on backing vocals, and Mirai Kawashima on everything else (Lead vocals, sound board, keyboards, bass) with their drummer switching multiple times throughout their tenure as a band (Mike Heller being the recording drummer on “Goh-Ka”). Their choral brutality staining the snow their instrumental talent lays as a foundation has progressively changed over the years, and for better or for worse, is most definitely different. That difference is ever so prominent in their 2nd release of the year:
+Goh-Ka
+Translating to a “hellfire” or "apocalyptic fire”, and to Metal-Archives encyclopedia is often “oversimplified to karma”. The album consists of Kuro-shi 1-9, which are “hell scrolls” detailing different parts of buddhist hell and sprinkles in standalone tracks to tie it all into an 11 track mythological bouquet. Throughout the course of the record, it depicts purgatory, death, “the nine stages of decay”, and other mediations, beliefs, and teachings of Buddhism. In an interview with New Noise Magazine, Kawashima speaks heavily on the album's focus on mortality, and how one “shouldn’t stick to your life… everything must go at some point”. It is a grim topic, but one centered around the musician’s older age, and makes the record as a whole that much more personal. Musically Goh-Ka incorporates traditional japanese sounds spanning from woodwind instruments to Shamisen strings as I mentioned earlier. It creates a dynamic atmosphere that allows the album to flow at separate paces while keeping it consistent to the overall moods surrounding the lyrics and musical unexpectedness the band is known for.
+This was a surprise favorite of mine. I did truly look for bands under 100k monthly listeners and chose this one initially cause the cover art was so freakin dope. I knew of Sigh from my younger years of exploring western black metal, to which I came across their English written and sung music. While I had never delved deep into the group, their exclusively Japanese 2026 release has me more hooked than ever to go back to the beginning and crack my ears to all of it. It has those eerie Japanese folk lore vibes and vocal styles while also being surprisingly electronic. Not to mention its crazy heaviness that is amplified by its soft portions, giving listeners a breath or two before hypnotizing them once more. Benjamin was quick to call out the similarities between the third track “Anzenshokon” and Black Sabbath’s “Planet Caravan”, which just wrapped a neat bow on top of this absolute gift of an album (Remember, it’s all Sabbath at the end of the day). 
+If you are looking for an progressive spin on Black metal, or just a weird oddity in 2026 music releases, go check out Goh-Ka.
+`,
+        youtubetitleBen: "Sigh - Full Performance (Live on KEXP)",
+        youtubetitleConnor: "Sigh - Full Live @ Frantic Fest (14/8/2025)",
+        youtubelinkBen: "0Zc9piQukgM",
+        youtubelinkConnor: "12ZNQspq3pE",
+        songtitleBen: "Anzenshokon",
+        songtitleConnor: "Anzenshokon",
+        spotifylink: "https://open.spotify.com/album/1c8i8e2R9qdxr0JznsHi2q"
     }
+
 };
 
 export function getContentForDay(day: number){
